@@ -107,8 +107,8 @@ impl OtpSecurity {
         }
     }
 
-    /// Valid boot keys, e.g. "none" or "0 1(revoked)".
-    pub fn boot_keys(&self) -> heapless::String<32> {
+    /// Valid boot keys, e.g. "none" or "0 1(revoked)"; 43 chars with all four revoked.
+    pub fn boot_keys(&self) -> heapless::String<48> {
         let mut s = heapless::String::new();
         for i in (0..4).filter(|i| self.keys_valid & 1 << i != 0) {
             let revoked = if self.keys_invalid & 1 << i != 0 { "(revoked)" } else { "" };

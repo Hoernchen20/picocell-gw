@@ -541,6 +541,18 @@ mod tests {
         let c = Counters::default();
         let meta: [_; 9] = core::array::from_fn(|i| (["a", "b", "c", "d", "e", "f", "g", "h", "i"][i], "1"));
         assert_eq!(gateway_stats(ID, 0, &c, None, None, &meta, &mut [0u8; 512]), Err(Overflow));
+        let long = [("boot_keys", "x".repeat(49))];
+        let long = [(long[0].0, long[0].1.as_str())];
+        assert_eq!(gateway_stats(ID, 0, &c, None, None, &long, &mut [0u8; 512]), Err(Overflow));
+    }
+
+    #[test]
+    fn metadata_all_keys_revoked() {
+        let v = "0(revoked) 1(revoked) 2(revoked) 3(revoked)";
+        let mut buf = [0u8; 128];
+        let n = gateway_stats(ID, 0, &Counters::default(), None, None, &[("boot_keys", v)], &mut buf).unwrap();
+        let s: gw::GatewayStats = decode(&buf[..n]).unwrap();
+        assert_eq!(s.metadata.get("boot_keys").map(|v| v.as_str()), Some(v));
     }
 
     #[test]

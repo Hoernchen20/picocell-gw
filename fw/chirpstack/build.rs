@@ -87,10 +87,11 @@ fn main() {
             &[
                 ".gw.GatewayStats.tx_packets_per_modulation",
                 ".gw.GatewayStats.rx_packets_per_modulation",
-                ".gw.GatewayStats.metadata",
             ],
             Config::new().max_len(8),
         )
+        // Fits all four boot keys revoked: "0(revoked) 1(revoked) 2(revoked) 3(revoked)".
+        .configure(".gw.GatewayStats.metadata", Config::new().max_len(8).max_bytes(48))
         .configure_many(SKIP, Config::new().skip(true));
     // struct.proto is imported by gw.proto but unused, and its recursive Value cannot
     // be generated without an allocator.
