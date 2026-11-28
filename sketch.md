@@ -140,7 +140,9 @@ FE terminal (see 2.4).
 | GP16–GP21 | — | W5500 (internal, do not use) |
 
 SPI lines from the Pico (SCK, MOSI, CS) get 33 Ω series resistors at the Pico
-side (edge damping, limits back-feed into the unpowered module). Pressing reset also
+side for edge damping. They do not limit back-feed into the unpowered module
+(3.3 V / 33 Ω is still 100 mA); that is handled by keeping the lines low or
+hi-Z while the module rail is off (see 2.4). Pressing reset also
 power-cycles the WM1302: GP15 goes hi-Z and the pull-down switches the buck off.
 
 WM1302 mPCIe pins (SPI version, from the Seeed datasheet):
@@ -315,7 +317,8 @@ placed, so they need a footprint but no stock.
 
 | Ref / function | Part | LCSC | Lib | Stock | Notes |
 |---|---|---|---|---|---|
-| 24 V input terminal | DEGSON 15EDGVC-5.08-03P-14-00AH (3-pin) | to check | ext | — | THT header, +24 V / 0 V / FE; plug 15EDGK-5.08-03P ordered separately (2-pin version was C23107080) |
+| 24 V input terminal | Phoenix Contact MSTBA 2,5/ 3-G-5,08 (1757255, 3-pin right-angle header) | C92141 | ext | 2.4k | +24 V / 0 V / FE at the top board edge, plug enters through the top face of the housing. Plug MSTB 2,5/ 3-ST-5,08 (1757022, C92143, 310) ordered separately. Stock KiCad footprint and 3D model (MSTBA …Horizontal) |
+| Enclosure | apra-norm apraRail DB6-MO6 closed, 107 × 90 × 48 mm, 6 modules (449-460-50) | — | — | Reichelt | PC, UL 94 V-0, board (102.6 × 86.4 mm) screwed to the two diagonal domes in the base (PT 3×6 / 3×10). Power plug in the top face; RJ45 and the two SMA bulkheads in the bottom face; LED light pipe through the lid |
 | PTC | TECHFUSE SMD075L-60V (2920) | C2833621 | ext | 4.3k | 0.75 A hold / 1.5 A trip, 60 V, Imax 100 A |
 | TVS | Vishay SM8S33AHE3_A/I (DO-218AB) | C335622 | ext | 4.5k | DOWO C312613 (9k) as second source |
 | Series Schottky | MDD SS210 (SMA) | C14996 | basic | 787k | 100 V 2 A |
@@ -328,20 +331,22 @@ placed, so they need a footprint but no stock.
 | 22 µF 25 V 1206 | Samsung CL31A226KAHNNNE | C12891 | basic | 492k | 5 V out (3×), 3.3 V out |
 | 5 V → 3.3 V buck | TI TPS563201DDCR | C116592 | ext | 112k | |
 | 2.2 µH inductor | Sunlord SWPA4030S2R2MT | C36409 | ext | 37k | |
-| Power mux | TI TPS2116DRLR (SOT-583) | to check | ext | — | VIN1 buck 5 V, VIN2 VBUS; replaces the SS34 |
+| Power mux | TI TPS2116DRLR (SOT-583) | C3235557 | ext | 20k | VIN1 buck 5 V, VIN2 VBUS; replaces the SS34 |
 | PPS buffer (DNP) | TI SN74LVC1G17DBVR (SOT-23-5) | to check | — | — | I_off, powered from the WM1302 rail |
-| Status LED | 0603 LED, basic library | to check | basic | — | |
-| Buttons | SMD tactile switch, basic library | to check | basic | — | 2× (provisioning, reset) |
+| Status LED | Hubei KENTO KT-0603R (red 0603) | C2286 | basic | — | Vf 1.8–2.4 V; R19 = 470 Ω → ~2–3 mA from GP28 (1 kΩ gave ~1.3 mA, dim behind a light pipe) |
+| Buttons | XKB TS-1187A-B-A-B (5.1 × 5.1 SMD) | C318884 | basic | 1.2M | 2× (provisioning, reset); matches the stock XKB TS-1187A footprint |
 | mPCIe socket | XUNPU PCIE-52P52H (5.2 mm) | C266899 | ext | 12k | SOFNG C444927 as second source |
-| Module standoff | Würth 9774030243R (M2, 3.0 mm SMT) | C22431109 | ext | 725 | height to check against socket drawing |
+| Module standoff | Würth 9774025243R (M2, 2.5 mm SMT) | C22431115 | ext | 2077 | socket card centre 3.25 mm → card bottom 2.75 mm (1.0 mm card); 2.5 mm + solder sits just below, the screw pulls the card down |
 | Pico headers | HCTL PM254-1-20-Z-8.5 (1×20 female) | C2897383 | ext | 4.2k | 2×, THT |
 | L76K LDO (DNP) | TI TLV75533PDBVR | C404027 | ext | 117k | active discharge, VIN ≤ 5.5 V |
 | GNSS (DNP) | Quectel L76KB-A58 | C2916234 | ext | 2.2k | |
 | GNSS U.FL (DNP) | BAT WIRELESS BWU.FL-IPEX1 | C5137195 | ext | 595k | |
 | GNSS bias L (DNP) | Murata LQG15HS68NJ02D (68 nH 0402) | C98000 | ext | 15k | |
 | GNSS RF ESD (DNP) | Nexperia PESD5V0F1BL (0.4 pF) | C45961 | ext | 53k | |
+| L76K VCC TVS (DNP) | ElecSuper ESD3V3D3 (SOD-323) | C5199164 | ext | — | V_RWM 3.3 V, V_BR ≥ 4.5 V, 450 W 8/20 µs, I_R ≤ 1 µA |
 | ATECC608B (DNP) | ATECC608B-SSHDA-T (SOIC-8) | C1518769 | ext | 921 | |
-| V_BCKP supercap (DNP) | not stocked at JLCPCB, see section 6 | — | — | — | THT, hand-soldered |
+| V_BCKP charge diode (DNP) | JSCJ 1N4148WS (SOD-323) | C2128 | basic | 1.5M | silicon instead of BAT54: nA reverse leakage while the LDO output is discharged |
+| V_BCKP supercap (DNP) | Eaton PHVL-3R9H474-R (horizontal pack) | — | — | — | not stocked at JLCPCB; THT, hand-soldered; footprint `picocell:C_Eaton_PHVL-3R9H_Horizontal` (body 17.3 × 14.5 × 9.0 lies flat behind the leads) |
 
 Resistors and small caps (0402/0603) from the basic library. THT parts (terminal,
 Pico headers, supercap) either via JLCPCB THT assembly or hand-soldered.
@@ -687,22 +692,28 @@ Keep a DNP footprint on the PCB.
     advises against a switching supply, so not from the Pico 3V3 rail.
   - V_BCKP must come up at the same time as or before VCC. Without it every start is
     a cold start (~30 s TTFF instead of 2 s). Decision: supercap on V_BCKP, charged
-    from the L76K LDO output via diode + 1 kΩ (Quectel reference circuit). No
+    from the L76K LDO output via diode + 1 kΩ (Quectel reference circuit). The diode
+    is a silicon 1N4148WS, not a Schottky: while the board is off the LDO's active
+    discharge pulls its output to 0 V, so the diode blocks ~3 V for hours, and a
+    BAT54 leaks µA when warm (same order as the 8 µA backup load). No
     battery to replace; bridges short power cuts. DNP 0 Ω to VCC as fallback.
   - Supercap sizing (L76K Hardware Design V1.0): V_BCKP 1.4–3.6 V (abs. max 3.6 V),
-    backup mode 8 µA; 4.7 µF + 100 nF + 33 pF at the pin. Charged to ~3.0 V
-    (3.3 V minus Schottky drop), usable ΔV = 3.0 − 1.4 = 1.6 V. Hold time
-    t = C · ΔV / I: 0.22 F → ~12 h, **0.47 F → ~26 h** (minus the supercap's own
-    leakage). Choice: 0.47 F, rated ≥ 3.3 V, leakage ≤ 2 µA; check the leakage in the
-    part's datasheet because it is in the same range as the 8 µA load. Charging
-    through 1 kΩ: τ = 470 s, ~25 min to full; initial 3 mA from the LDO is fine.
+    backup mode 8 µA; 4.7 µF + 100 nF + 33 pF at the pin. Charged to ~2.9 V
+    (3.3 V minus ~0.4 V silicon diode drop at µA current), usable ΔV = 2.9 − 1.4 =
+    1.5 V. Hold time t = C · ΔV / I with I = 8 µA + 1 µA supercap leakage:
+    0.22 F → ~10 h, **0.47 F → ~22 h**. Choice: 0.47 F, rated ≥ 3.3 V, leakage
+    ≤ 2 µA (PHVL: 1.0 µA nominal). Charging through 1 kΩ: τ = 470 s, ~25 min to
+    full; initial 3 mA from the LDO is fine.
     Measure the real backup current on the board.
   - Part: JLCPCB stocks no 0.47 F supercap and no reflow-capable backup cell (MS621FE,
     ML414 out of stock); most supercaps are not reflow-rated anyway. Since the whole
     GNSS block is DNP, the supercap is a THT part hand-soldered together with the
-    L76K. Candidate: Eaton PHVL-3R9H474-R (0.47 F, 3.9 V rated, radial, "low
-    leakage" for RTC backup, −40…+65 °C); leakage figure still to be read from the
-    datasheet. Alternative KEMET FGH0V474ZF (3.5 V).
+    L76K. Part: Eaton PHVL-3R9H474-R (0.47 F −10/+30 %, 3.9 V working / 5.0 V surge,
+    ESR ≤ 0.40 Ω, leakage 1.0 µA nominal at 20 °C after 72 h, −40…+65 °C, +85 °C
+    extended; datasheet ELX1022 in hw/datasheets/). Horizontal pack: leads 0.5 mm
+    on 11.8 mm pitch, bent down 2.0 mm in front of the 17.3 × 14.5 × 9.0 mm body,
+    longer lead is positive. Hand soldering only (wave-solder profile in the
+    datasheet; 350 °C for 4–5 s by iron). Alternative KEMET FGH0V474ZF (3.5 V).
   - I/O level = VCC (3.3 V), connects directly to the RP2350. UART 9600–115200 baud,
     no flow control; default rate depends on firmware version (Waveshare documents
     9600). Firmware probes 9600 then 115200 until valid NMEA arrives, then
@@ -988,26 +999,80 @@ Done items are described in `fw/README.md` and the commit history.
 
 ### 9.2 Hardware and verification
 
-- Look up LCSC numbers and stock for the new parts (3-pin terminal, TPS2116, SN74LVC1G17,
-  LED, buttons).
-- Schematic (hw/, KiCad 8) started: all blocks drawn, ERC clean. Footprints still
-  missing: SM8S33A (DO-218AB), FCH0650 15 µH, mPCIe socket PCIE-52P52H + standoff,
-  L76K VCC TVS (part to choose), supercap, V_BCKP diode (low-leakage part to choose).
-  Check the terminal footprint (MSTBVA-compatible) against the DEGSON drawing and the
-  Pico footprint against the W5500-EVB-Pico2 header positions.
-- Check the GNSS active-antenna bias / DC block / π-match against the L76K Hardware
-  Design reference circuit (drawn with the bias on the connector side of a 100 pF
-  DC block).
-- Mechanics before layout: enclosure / board outline (DIN rail?), positions of the
-  terminal, RJ45, USB-C, LED light pipe, buttons and the two U.FL → SMA pigtails.
+- Look up LCSC numbers: SN74LVC1G17DBVR (only a TECH PUBLIC clone C19829662 found; DNP, so not urgent),
+  and the basic-library passives (most resistors/small caps have no LCSC field yet).
+- Schematic (hw/, KiCad 8) started: all blocks drawn, ERC clean. Footprints done:
+  SM8S33A and FCH0650 in the project library `hw/lib/picocell.pretty` (from the
+  Vishay / Fangcheng land patterns), mPCIe socket uses the stock
+  `BUS_PCI_Express_Mini` (pads, pegs and hold-down pads match the XUNPU PCIE-52P52H
+  drawing), polymer cap 7343-31, standoff H1 (stock Würth footprint, pad on GND,
+  in BOM), L76K VCC TVS D4 = ElecSuper ESD3V3D3 (SOD-323), supercap C28 (project
+  footprint from the Eaton ELX1022 drawing), V_BCKP diode D5 = 1N4148WS. All parts
+  have footprints; ERC has no errors or warnings. Input terminal is the Phoenix
+  MSTBA 2,5/3-G-5,08 right-angle header (stock footprint, plug from the top). Module A1 uses the project footprint
+  `picocell:W5500-EVB-Pico2`: header pinout checked against the WIZnet schematic
+  V1.0 (standard Pico pinout, GND on 3/8/13/18/23/28/33/38). The stock Pico
+  footprint drew only a 51 mm outline, but the module is 80 × 21 mm: pin 1 is
+  4.37 mm from the USB-C end and the board runs 27.37 mm past pins 20/21 to the
+  RJ45 end. The RJ45 sticks out about 4–5 mm past that edge (scaled from the drawing). Its
+  two Ø2.0 holes are at the USB end only, 14.0 mm apart (Pico: 11.4 mm, four holes).
+  Keep the RJ45 end at the board/enclosure edge and leave the area under it free
+  of tall parts. Board mounting holes come with the outline.
+- GNSS antenna circuit checked against the L76K Hardware Design V1.0, fig. 14
+  (active antenna with detection): bias via R25 + L4 68 nH on the connector side of
+  the C32 100 pF DC block, π-match C34/R26/C33 (0R, 2× NM), ESD D6 at the
+  connector, all as in the reference. Added the bias decoupling the reference has
+  and the schematic lacked: C35 100 pF + C36 100 nF from the L4/R25 node to GND.
+  ANTON stays unused (fig. 14 switches the antenna through VDD_RF).
+- Stackup: JLCPCB 4-layer 1.6 mm default JLC04161H-7628 (L1–L2 7628 prepreg
+  0.2104 mm, εr 4.4; core 1.065 mm; outer 1 oz, inner 0.5 oz). L2 solid GND,
+  L3 power pours + slow signals, L1/L4 parts and signals.
+- GNSS RF line (J3 → D6 → C32 → R26 → U7 RF_IN): 50 Ω grounded coplanar on L1,
+  0.36 mm track, 0.20 mm gap to the L1 GND pour, GND stitching vias along both
+  sides (calculated ≈ 50 Ω; confirm in the JLCPCB impedance calculator before
+  ordering). Set the L1 GND pour's clearance to 0.2 mm (or a rule area) so the
+  pour keeps the 0.20 mm gap. Only RF trace on the board: LoRa and Ethernet
+  have their RF / magnetics on the modules.
+- Net classes (`picocell-gw.kicad_pro`, assigned by name pattern; the nets have
+  labels now): Default 0.2/0.2 mm, via 0.6/0.3; Power 0.8 mm (5V_SYS, 5V_BUCK,
+  VBUS, 3V3_WM, VIN_FILT, VIN_BUCK); Surge 2.0 mm, 0.5 mm clearance (VIN_TERM,
+  VIN_PROT: terminal → PTC → TVS, 250 A surge pulse); RF 0.36 mm, 0.2 mm
+  (GNSS_ANT, GNSS_RF_M, GNSS_RF_IN). Pour the surge path, the TVS/terminal GND and
+  the buck switch nodes as copper areas by hand; the class widths are minimums.
+- Passives are 0603 except the six parts in the GNSS RF line (C32, C33, C34, C35,
+  R26, L4 stay 0402 to match the 0.36 mm track).
+- Enclosure: apra-norm apraRail DB6-MO6 (449-460-50, 107 × 90 × 48 mm, closed). Chosen over
+  the Phoenix ME MAX 22.5 (≈14 mm part height, no room for RJ45 + 2 SMA on a 22.5 mm face),
+  Bopla CombiNorm (the 80 mm Pico module + RJ45 does not fit the 72 mm boards, RJ45 would face
+  the front) and box4u (stepped lid, awkward RJ45 cutout). The Pico lies along the 90 mm
+  length with the RJ45 at the bottom edge; 80 mm module + 4–5 mm RJ45 overhang need about 85
+  of the 86.4 mm board (see below). The 33 mm height is too low for the 13.5 mm RJ45, so 48 mm.
+- Board outline (hw/picocell-gw.kicad_pcb), measured from the Reichelt STEP of 449-360-50
+  (apraRail DB with the same base, 044936001; the lid in that file is a different, 58 mm one):
+  - Base: 107.0 × 89.9 mm outside; inside 103.0 (along the rail) × 87.0 mm at board level. The
+    lid's long walls come down inside the base, 86.6 mm apart from just above the board top.
+  - Edge.Cuts 102.6 × 86.4 mm (0.2 mm to the base end walls, 0.1 mm to the lid walls), 1.6 mm.
+  - Two domes only, diagonal, at (±43.7, ±26.7) mm from the centre (along the rail, across it):
+    top Ø6.4, pilot Ø2.8 for PT 3, top 3.3 mm above the floor. The board rests on them; H101/H102
+    (MountingHole_3.2mm_M3, board-only, locked). The base looks the same turned by 180°.
+  - Side plates (short ends, middle 39.2 mm) reach 1.3 mm further in, from the board top up:
+    no parts higher than the PCB within 1.3 mm of the short edges there (User.Drawings).
+  - Long edges = top face (terminal) / bottom face (RJ45, SMA); the 86.4 mm runs along the Pico.
+- Still to do: confirm the shared base and the DB6-MO6 lid height on a sample (vertrieb@apra.de
+  for the 449-460-50 STEP). Then place the terminal (top edge), RJ45 and the two U.FL → SMA
+  pigtails (bottom face), USB-C, LED light pipe and buttons.
 
 - Measure WM1302 3.3 V current at max TX power on the real board (datasheet: 415 mA)
   and check the 3.3 V droop with ≤ 68 µF (TPS563201 limit); try the DNP polymer
   footprint only if needed.
 - Confirm the surge estimate (TVS ≤ 72 V, buck VIN ≤ 63 V) in LTspice with the
   LMR38020 model and a saturating inductor, later with a surge test.
-- Check the mPCIe standoff height (3.0 mm Würth 9774030243R) against the XUNPU
-  PCIE-52P52H drawing and the WM1302 outline before layout.
-- Read the leakage of the Eaton PHVL-3R9H474-R from its datasheet (≤ 2 µA wanted);
-  measure backup current.
+- mPCIe standoff height checked: XUNPU and SOFNG PCIE-52P52H drawings put the card
+  centre at 3.25 mm, so a 1.0 mm card has its bottom at 2.75 mm. 3.0 mm was 0.25 mm
+  too high; changed H1 to the 2.5 mm Würth 9774025243R (C22431115). Measure the
+  WM1302 PCB thickness when it arrives (0.8 mm card would sit at 2.85 mm, still fine).
+  Layout: keep the 5.8 × 5.8 mm keep-out at the hold-down (XUNPU land pattern) and
+  nothing taller than ~2 mm under the module.
+- Measure the V_BCKP backup current on the board (datasheet: L76K 8 µA, PHVL
+  leakage 1.0 µA nominal).
 - Measure the TLS handshake time on the RP2350 (P-256 in software); confirm RAM.
