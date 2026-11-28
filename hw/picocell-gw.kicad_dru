@@ -1,0 +1,18 @@
+(version 1)
+
+# GNSS RF line J3 -> D6 -> C32 -> R26 -> U7 RF_IN: 50 ohm GCPW on L1,
+# 0.36 mm track, 0.20 mm gap to the L1 GND pour (sketch.md). The gap comes
+# from the RF class clearance and the GND zones' 0.2 mm clearance.
+(rule "RF track width"
+	(condition "A.NetClass == 'RF'")
+	(constraint track_width (min 0.36mm) (opt 0.36mm) (max 0.36mm)))
+
+(rule "RF only on F.Cu (inner)"
+	(layer inner)
+	(condition "A.NetClass == 'RF'")
+	(constraint disallow track via))
+
+(rule "RF only on F.Cu (bottom)"
+	(layer "B.Cu")
+	(condition "A.NetClass == 'RF'")
+	(constraint disallow track via))

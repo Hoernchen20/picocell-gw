@@ -625,6 +625,14 @@
       {
         "netclass": "RF",
         "pattern": "*/GNSS_RF_IN"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(U1-SW)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(U3-SW)"
       }
     ]
   },
