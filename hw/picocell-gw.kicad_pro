@@ -70,7 +70,16 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "hole_clearance|165035000|86295000|f00266c8-1720-459a-970a-77dccd269d3d|1e80428a-8fcb-44a4-a89c-ca209de4d351",
+          "Wuerth 9774025243 land pattern per datasheet: pad ring to the edge of the 3.0 mm NPTH (spigot 2.8 mm)"
+        ],
+        [
+          "hole_clearance|140835000|86295000|c845f96c-0793-479b-94c6-d7be5f933c1c|b7027b91-7dcb-4371-8ff9-3fd23b78cb26",
+          "Wuerth 9774025243 land pattern per datasheet: pad ring to the edge of the 3.0 mm NPTH (spigot 2.8 mm)"
+        ]
+      ],
       "meta": {
         "version": 2
       },

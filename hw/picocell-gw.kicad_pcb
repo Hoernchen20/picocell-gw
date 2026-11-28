@@ -5435,7 +5435,7 @@
 			)
 		)
 	)
-	(footprint "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal"
+	(footprint "picocell:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal_EdgeOverhang"
 		(layer "F.Cu")
 		(uuid "4505f972-f0f3-499c-b97c-7a588c660d7f")
 		(at 183.495 66.53 180)
@@ -7347,7 +7347,7 @@
 			)
 		)
 	)
-	(footprint "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias"
+	(footprint "picocell:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias_Drill0.3"
 		(layer "F.Cu")
 		(uuid "56696f14-7250-44c3-a183-45bcfe6233c8")
 		(at 181.4 89.6 90)
@@ -7759,7 +7759,7 @@
 		(pad "9" thru_hole circle
 			(at -0.7 -1.2 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7771,7 +7771,7 @@
 		(pad "9" thru_hole circle
 			(at -0.7 0 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7783,7 +7783,7 @@
 		(pad "9" thru_hole circle
 			(at -0.7 1.2 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7817,7 +7817,7 @@
 		(pad "9" thru_hole circle
 			(at 0.7 -1.2 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7829,7 +7829,7 @@
 		(pad "9" thru_hole circle
 			(at 0.7 0 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7841,7 +7841,7 @@
 		(pad "9" thru_hole circle
 			(at 0.7 1.2 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -22155,7 +22155,7 @@
 	(segment
 		(start 147.475 81.9)
 		(end 147.475 83.4)
-		(width 0.4)
+		(width 1)
 		(layer "F.Cu")
 		(net "3V3_WM")
 		(uuid "458e3a90-eb18-4089-b1dd-9d47a36a5a1b")
@@ -22183,14 +22183,6 @@
 		(layer "F.Cu")
 		(net "3V3_WM")
 		(uuid "4fb1718a-26fd-4cc8-b2a2-0e3e7b3f2097")
-	)
-	(segment
-		(start 147.475 81.9)
-		(end 147.475 83.4)
-		(width 1)
-		(layer "F.Cu")
-		(net "3V3_WM")
-		(uuid "52ed2379-f552-45a2-839d-d6549fd26699")
 	)
 	(segment
 		(start 101 75.825)
