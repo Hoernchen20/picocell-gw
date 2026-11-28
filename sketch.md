@@ -336,7 +336,7 @@ placed, so they need a footprint but no stock.
 | Status LED | Hubei KENTO KT-0603R (red 0603) | C2286 | basic | — | Vf 1.8–2.4 V; R19 = 470 Ω → ~2–3 mA from GP28 (1 kΩ gave ~1.3 mA, dim behind a light pipe) |
 | Buttons | XKB TS-1187A-B-A-B (5.1 × 5.1 SMD) | C318884 | basic | 1.2M | 2× (provisioning, reset); matches the stock XKB TS-1187A footprint |
 | mPCIe socket | XUNPU PCIE-52P52H (5.2 mm) | C266899 | ext | 12k | SOFNG C444927 as second source |
-| Module standoff | Würth 9774025243R (M2, 2.5 mm SMT) | C22431115 | ext | 2077 | socket card centre 3.25 mm → card bottom 2.75 mm (1.0 mm card); 2.5 mm + solder sits just below, the screw pulls the card down |
+| Module standoff ×2 (H1, H2) | Würth 9774025243R (M2, 2.5 mm SMT) | C22431115 | ext | 2077 | both card corners, ±12.10 mm from the socket centre and 47.94 mm out from the peg line (from the Seeed WM1302 Pi HAT board); socket card centre 3.25 mm → card bottom 2.75 mm (1.0 mm card); 2.5 mm + solder sits just below, the screw pulls the card down |
 | Pico headers | HCTL PM254-1-20-Z-8.5 (1×20 female) | C2897383 | ext | 4.2k | 2×, THT |
 | L76K LDO (DNP) | TI TLV75533PDBVR | C404027 | ext | 117k | active discharge, VIN ≤ 5.5 V |
 | GNSS (DNP) | Quectel L76KB-A58 | C2916234 | ext | 2.2k | |
@@ -1003,10 +1003,12 @@ Done items are described in `fw/README.md` and the commit history.
   and the basic-library passives (most resistors/small caps have no LCSC field yet).
 - Schematic (hw/, KiCad 8) started: all blocks drawn, ERC clean. Footprints done:
   SM8S33A and FCH0650 in the project library `hw/lib/picocell.pretty` (from the
-  Vishay / Fangcheng land patterns), mPCIe socket uses the stock
-  `BUS_PCI_Express_Mini` (pads, pegs and hold-down pads match the XUNPU PCIE-52P52H
-  drawing), polymer cap 7343-31, standoff H1 (stock Würth footprint, pad on GND,
-  in BOM), L76K VCC TVS D4 = ElecSuper ESD3V3D3 (SOD-323), supercap C28 (project
+  Vishay / Fangcheng land patterns), mPCIe socket uses the project
+  footprint `picocell:BUS_PCI_Express_Mini_FullCard` (stock `BUS_PCI_Express_Mini`
+  pads, pegs and hold-down pads, which match the XUNPU PCIE-52P52H drawing, plus the
+  full-size card outline and both standoff positions on F.Fab, taken from Seeed's
+  WM1302 Pi HAT v1.0 Eagle board), polymer cap 7343-31, standoffs H1/H2 (stock Würth
+  footprint, pad on GND, in BOM; grouped with J2 in the PCB), L76K VCC TVS D4 = ElecSuper ESD3V3D3 (SOD-323), supercap C28 (project
   footprint from the Eaton ELX1022 drawing), V_BCKP diode D5 = 1N4148WS. All parts
   have footprints; ERC has no errors or warnings. Input terminal is the Phoenix
   MSTBA 2,5/3-G-5,08 right-angle header (stock footprint, plug from the top). Module A1 uses the project footprint

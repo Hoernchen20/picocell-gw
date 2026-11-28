@@ -27,7 +27,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Module:RaspberryPi_Pico_Common_THT"
+		(property "Footprint" "picocell:W5500-EVB-Pico2"
 			(at 0 -35.56 0)
 			(effects
 				(font
