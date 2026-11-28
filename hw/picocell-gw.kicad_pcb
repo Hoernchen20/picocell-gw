@@ -90,11 +90,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "017a19ec-a962-4de5-9c0d-afaae097c90c")
-		(at 51.105 19.755)
+		(at 187.4 92.4 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C5"
-			(at 0 -1.43 0)
+			(at 0 -1.43 270)
 			(layer "F.SilkS")
 			(uuid "bca7adc1-201c-4caf-92d4-4466ba565746")
 			(effects
@@ -105,7 +105,7 @@
 			)
 		)
 		(property "Value" "100n 100V"
-			(at 0 1.43 0)
+			(at 0 1.43 270)
 			(layer "F.Fab")
 			(uuid "8573ead6-b749-4efb-a666-ec274f707cd8")
 			(effects
@@ -116,7 +116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dea46186-5807-4d45-b57e-9ad40aa69a80")
@@ -127,7 +127,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0c8f3d17-a9ed-4114-ad92-d93477e6b266")
@@ -138,7 +138,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4e7e875a-174b-494e-ae67-596c883c8918")
@@ -150,7 +150,7 @@
 			)
 		)
 		(property "LCSC" "C15725"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -175,16 +175,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.14058 -0.51)
-			(end 0.14058 -0.51)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b545aa5d-66a1-4709-a902-37e9109684eb")
-		)
-		(fp_line
 			(start -0.14058 0.51)
 			(end 0.14058 0.51)
 			(stroke
@@ -193,6 +183,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "38630cd7-546b-4cb6-b545-d2b00a6fc98b")
+		)
+		(fp_line
+			(start -0.14058 -0.51)
+			(end 0.14058 -0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b545aa5d-66a1-4709-a902-37e9109684eb")
 		)
 		(fp_rect
 			(start -1.48 -0.73)
@@ -217,7 +217,7 @@
 			(uuid "3469b9cf-b1f3-46c0-98a8-36d8b5b0d344")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "deba42ba-4df9-4262-82d5-e6ccf72a1a1f")
 			(effects
@@ -228,7 +228,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 270)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -237,7 +237,7 @@
 			(uuid "ae921825-1eff-414c-9756-05db5ff4993c")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 270)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1262,11 +1262,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "05ae31b5-0c34-4de6-a036-e7b771b13e53")
-		(at 73.665 107.955)
+		(at 175.3 118.6 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C30"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "8eda1a5b-04c6-404b-a987-6da7c7101059")
 			(effects
@@ -1277,7 +1277,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "a5142b04-95f7-4ff2-935e-a6d0616e2e6c")
 			(effects
@@ -1288,7 +1288,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1f42ffbf-d065-4583-a7b3-23f560385911")
@@ -1299,7 +1299,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9c578e5b-c1db-4f59-bb89-7061b6983724")
@@ -1310,7 +1310,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6921871e-fb29-4608-8a04-b08f119d6b82")
@@ -1376,7 +1376,7 @@
 			(uuid "126b9806-fc50-44de-b6c4-cbc945907f84")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "7413f17d-da20-4345-b9ea-5fe9b5a65f9c")
 			(effects
@@ -1387,7 +1387,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1396,7 +1396,7 @@
 			(uuid "d2c24a56-9d35-4e6f-9b59-4df1a056d201")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1420,7 +1420,7 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "0afed7f3-e990-4997-9a97-9dd019e262a4")
-		(at 88.515 87.355)
+		(at 146 79.3)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C15"
@@ -1591,7 +1591,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "1111c71a-fa05-411b-8b9e-5caca0d00645")
-		(at 73.665 105.445)
+		(at 179.9 109.2)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C29"
@@ -1749,7 +1749,7 @@
 	(footprint "Capacitor_SMD:CP_Elec_8x10"
 		(layer "F.Cu")
 		(uuid "185490ae-698f-44f2-b8ac-ef0375f5a51b")
-		(at 59.17 33.275)
+		(at 194.5 93)
 		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 8.0x10mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C3"
@@ -2222,11 +2222,11 @@
 	(footprint "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 		(layer "F.Cu")
 		(uuid "190b4a36-eaa1-4564-ab71-37e72d92ec9e")
-		(at 74.395 85.355)
+		(at 193.5 138.2 -90)
 		(descr "Hirose U.FL Coaxial (https://www.hirose.com/en/product/document?clcode=CL0331-0472-2-01&productname=U.FL-R-SMT-1(01)&series=U.FL&documenttype=2DDrawing&lang=en&documentid=0000940668)")
 		(tags "Hirose U.FL Coaxial")
 		(property "Reference" "J3"
-			(at 0 -3.2 0)
+			(at 0 -3.2 270)
 			(layer "F.SilkS")
 			(uuid "b3089f5f-20e0-471d-8ada-1be227543513")
 			(effects
@@ -2237,7 +2237,7 @@
 			)
 		)
 		(property "Value" "U.FL GNSS"
-			(at 0 3.2 0)
+			(at 0 3.2 270)
 			(layer "F.Fab")
 			(uuid "1b9467e7-9ece-4b29-ab5f-c039a1d5fe15")
 			(effects
@@ -2248,7 +2248,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2261,7 +2261,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2274,7 +2274,7 @@
 			)
 		)
 		(property "MPN" "BAT WIRELESS BWU.FL-IPEX1"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2287,7 +2287,7 @@
 			)
 		)
 		(property "LCSC" "C5137195"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2323,14 +2323,14 @@
 			(uuid "35bee7a4-e249-44a7-8705-1ff7103743e2")
 		)
 		(fp_line
-			(start -1.36 -1.4)
-			(end -1.36 -0.76)
+			(start -1.36 1.4)
+			(end -1.36 0.76)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "f8bb763f-e068-4e37-b170-b2bfb41fd983")
+			(uuid "c5e135a2-5615-4bd8-bfcb-8dec3ec9f42c")
 		)
 		(fp_line
 			(start -1.36 -0.76)
@@ -2343,16 +2343,6 @@
 			(uuid "614a6667-bad9-4f64-8e6f-7e38315768aa")
 		)
 		(fp_line
-			(start -1.36 1.4)
-			(end -1.36 0.76)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c5e135a2-5615-4bd8-bfcb-8dec3ec9f42c")
-		)
-		(fp_line
 			(start 1.36 -1.35)
 			(end 1.36 1.35)
 			(stroke
@@ -2361,6 +2351,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "3d1dc16f-5ead-4e1f-b04e-e49df31fd09e")
+		)
+		(fp_line
+			(start -1.36 -1.4)
+			(end -1.36 -0.76)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f8bb763f-e068-4e37-b170-b2bfb41fd983")
 		)
 		(fp_poly
 			(pts
@@ -2377,14 +2377,54 @@
 			(uuid "a28b7c8a-bdd8-443a-b49d-03a695c0ca76")
 		)
 		(fp_line
-			(start -1.55 0.3)
-			(end -1.55 -0.15)
+			(start -0.9 1.5)
+			(end 0.9 1.5)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "187b5335-0cd2-4545-ae56-dd65db1265e6")
+			(uuid "a4f05af8-c3ee-4b32-8ef8-0244c6eb1c3d")
+		)
+		(fp_line
+			(start -0.9 1.5)
+			(end -0.9 1.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "421e878c-3d71-4805-beb4-0f3b32cf025a")
+		)
+		(fp_line
+			(start 0.9 1.5)
+			(end 0.9 1.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b0f7b3e6-fae4-4f5b-8616-05aa7eba9401")
+		)
+		(fp_line
+			(start -0.9 1.3)
+			(end -1.3 1.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "aeb7d641-d669-4c40-be97-ed51ac806aea")
+		)
+		(fp_line
+			(start 1.3 1.3)
+			(end 0.9 1.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "075c01fd-d2a9-4a29-a770-383db679a2e7")
 		)
 		(fp_line
 			(start -1.55 0.3)
@@ -2395,6 +2435,26 @@
 			)
 			(layer "F.Fab")
 			(uuid "d393008c-9024-458a-825c-4f3b075063a1")
+		)
+		(fp_line
+			(start -1.55 0.3)
+			(end -1.55 -0.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "187b5335-0cd2-4545-ae56-dd65db1265e6")
+		)
+		(fp_line
+			(start -1.3 0.3)
+			(end -1.3 1.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "aa5cd651-c3b3-4730-808a-d785ab6ca3f5")
 		)
 		(fp_line
 			(start -1.4 -0.3)
@@ -2427,14 +2487,34 @@
 			(uuid "06059022-f252-48e7-8289-7a02bd83dda1")
 		)
 		(fp_line
-			(start -1.3 0.3)
-			(end -1.3 1.3)
+			(start -0.9 -1.3)
+			(end -1.3 -1.3)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "aa5cd651-c3b3-4730-808a-d785ab6ca3f5")
+			(uuid "bc4625bc-ea7c-4cbb-8bd7-e7fc327648ea")
+		)
+		(fp_line
+			(start 1.3 -1.3)
+			(end 1.3 1.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "942a8312-b64f-48f7-a93c-aa919577e40d")
+		)
+		(fp_line
+			(start 1.3 -1.3)
+			(end 0.9 -1.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "09575205-56da-4e3f-a547-a2e5fed73ee1")
 		)
 		(fp_line
 			(start -0.9 -1.5)
@@ -2457,46 +2537,6 @@
 			(uuid "92104a9d-9e8d-4dad-aae8-56b05d177067")
 		)
 		(fp_line
-			(start -0.9 -1.3)
-			(end -1.3 -1.3)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "bc4625bc-ea7c-4cbb-8bd7-e7fc327648ea")
-		)
-		(fp_line
-			(start -0.9 1.3)
-			(end -1.3 1.3)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "aeb7d641-d669-4c40-be97-ed51ac806aea")
-		)
-		(fp_line
-			(start -0.9 1.5)
-			(end -0.9 1.3)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "421e878c-3d71-4805-beb4-0f3b32cf025a")
-		)
-		(fp_line
-			(start -0.9 1.5)
-			(end 0.9 1.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "a4f05af8-c3ee-4b32-8ef8-0244c6eb1c3d")
-		)
-		(fp_line
 			(start 0.9 -1.5)
 			(end 0.9 -1.3)
 			(stroke
@@ -2506,48 +2546,8 @@
 			(layer "F.Fab")
 			(uuid "1867cfe2-cbaf-45f2-b2c5-12d5a9ed2901")
 		)
-		(fp_line
-			(start 0.9 1.5)
-			(end 0.9 1.3)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "b0f7b3e6-fae4-4f5b-8616-05aa7eba9401")
-		)
-		(fp_line
-			(start 1.3 -1.3)
-			(end 0.9 -1.3)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "09575205-56da-4e3f-a547-a2e5fed73ee1")
-		)
-		(fp_line
-			(start 1.3 -1.3)
-			(end 1.3 1.3)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "942a8312-b64f-48f7-a93c-aa919577e40d")
-		)
-		(fp_line
-			(start 1.3 1.3)
-			(end 0.9 1.3)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "075c01fd-d2a9-4a29-a770-383db679a2e7")
-		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "fa4c0d1c-4338-4897-bca2-937783331efe")
 			(effects
@@ -2558,7 +2558,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.525 0)
+			(at -1.525 0 270)
 			(size 1.05 1)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -2568,7 +2568,7 @@
 			(uuid "34551acf-58c2-41f2-adff-e68fd817ef95")
 		)
 		(pad "2" smd roundrect
-			(at 0 -1.475)
+			(at 0 -1.475 270)
 			(size 2.2 1.05)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.2380952381)
@@ -2578,7 +2578,7 @@
 			(uuid "dbd71406-0e37-458d-8586-e967235f0a91")
 		)
 		(pad "2" smd roundrect
-			(at 0 1.475)
+			(at 0 1.475 270)
 			(size 2.2 1.05)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.2380952381)
@@ -2614,7 +2614,7 @@
 			)
 			(polygon
 				(pts
-					(xy 75.495 84.405) (xy 73.405 84.405) (xy 73.405 86.305) (xy 75.495 86.305)
+					(xy 194.45 139.3) (xy 194.45 137.21) (xy 192.55 137.21) (xy 192.55 139.3)
 				)
 			)
 		)
@@ -2634,7 +2634,7 @@
 	(footprint "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
 		(layer "F.Cu")
 		(uuid "19be1a3f-d2e7-4456-869e-32e38a45e762")
-		(at 42.825 39.395)
+		(at 105.4 62)
 		(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 		(tags "SPST Tactile Switch")
 		(property "Reference" "SW1"
@@ -3152,11 +3152,11 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "1bfa15c0-62b1-4c5e-8ed3-ae196237dd69")
-		(at 67.765 50.865)
+		(at 172.1 95 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C8"
-			(at 0 -1.85 0)
+			(at 0 -1.85 270)
 			(layer "F.SilkS")
 			(uuid "65c4d84d-eb94-4c43-a687-2c3ddf0268ae")
 			(effects
@@ -3167,7 +3167,7 @@
 			)
 		)
 		(property "Value" "22u 25V"
-			(at 0 1.85 0)
+			(at 0 1.85 270)
 			(layer "F.Fab")
 			(uuid "af4375ab-7106-45c7-8691-0f47ec9253e7")
 			(effects
@@ -3178,7 +3178,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ef6fa8ac-a6ac-4b88-878c-95e7eaec6700")
@@ -3189,7 +3189,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3e4765fd-28f3-42f4-93cc-4b9782f1b77d")
@@ -3200,7 +3200,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "94a1109f-8a96-4927-8763-56d7352d5cab")
@@ -3212,7 +3212,7 @@
 			)
 		)
 		(property "LCSC" "C12891"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3237,16 +3237,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "30be85e2-269b-4d5b-b9e8-bc739c469217")
-		)
-		(fp_line
 			(start -0.711252 0.91)
 			(end 0.711252 0.91)
 			(stroke
@@ -3255,6 +3245,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "45d35766-f07f-459f-bb3b-c0ee8af9d262")
+		)
+		(fp_line
+			(start -0.711252 -0.91)
+			(end 0.711252 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "30be85e2-269b-4d5b-b9e8-bc739c469217")
 		)
 		(fp_rect
 			(start -2.3 -1.15)
@@ -3279,7 +3279,7 @@
 			(uuid "1effbd1c-a07d-4113-977f-062ddde2a253")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "d47075f6-52c6-4a81-b832-9d4f39ab9770")
 			(effects
@@ -3290,7 +3290,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.475 0)
+			(at -1.475 0 270)
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -3299,7 +3299,7 @@
 			(uuid "47299054-1f9e-40b7-a6a5-677ee0b281b2")
 		)
 		(pad "2" smd roundrect
-			(at 1.475 0)
+			(at 1.475 0 270)
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -3323,11 +3323,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "24f192a1-ad73-4a9e-b529-708268ce6eb0")
-		(at 73.665 110.465)
+		(at 177 118.6 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C31"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "cbd4a8c4-5a83-477e-880f-cf54aabed57b")
 			(effects
@@ -3338,7 +3338,7 @@
 			)
 		)
 		(property "Value" "33p"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "01f5ce8e-cad0-439c-9272-eb1a14850353")
 			(effects
@@ -3349,7 +3349,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eefd46e6-c5e3-411a-b0b2-a9d31ad9c92e")
@@ -3360,7 +3360,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "769bb8a8-ea01-4d4a-99d3-5edde0ab9f51")
@@ -3371,7 +3371,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b74789de-8470-409e-873e-91ce80f29235")
@@ -3437,7 +3437,7 @@
 			(uuid "6eb2b135-23f7-4861-8d95-6a930e00dfd6")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "a65561b2-d167-463e-baae-327edf5dbe39")
 			(effects
@@ -3448,7 +3448,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3457,7 +3457,7 @@
 			(uuid "f566917f-1d84-40ea-a1db-edda9d0a59b3")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3588,11 +3588,11 @@
 	(footprint "picocell:D_DO-218AB"
 		(layer "F.Cu")
 		(uuid "26e029cc-3f18-4f06-bef0-4995123e8ef0")
-		(at 74.015 39.415)
+		(at 175.3 76.5 180)
 		(descr "Diode, DO-218AB (Vishay SM8S series), pad layout from Vishay doc 88387 rev 04-Nov-16 (max values: tab pad 9.3x10.5, gap 3.8, lead pad 2.3x3.0, overall 15.4). Pad 1 = lead (cathode), pad 2 = heatsink tab (anode)")
 		(tags "diode TVS DO-218AB SM8S")
 		(property "Reference" "D1"
-			(at 0 -6.6 0)
+			(at 0 -6.6 180)
 			(layer "F.SilkS")
 			(uuid "afe28bb8-19d7-4c7f-a75c-d6c0598c417f")
 			(effects
@@ -3603,7 +3603,7 @@
 			)
 		)
 		(property "Value" "SM8S33A"
-			(at 0 6.6 0)
+			(at 0 6.6 180)
 			(layer "F.Fab")
 			(uuid "67d8f2a3-de02-434b-ba60-024fa2123b60")
 			(effects
@@ -3614,7 +3614,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9cd4a0fa-9aa1-43d2-befc-981ae6374744")
@@ -3626,7 +3626,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ba5c7adb-718b-4c60-9911-be14754d7b14")
@@ -3638,7 +3638,7 @@
 			)
 		)
 		(property "MPN" "Vishay SM8S33AHE3_A/I"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3651,7 +3651,7 @@
 			)
 		)
 		(property "LCSC" "C335622"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3676,14 +3676,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -8.05 -5.65)
-			(end -8.05 5.65)
+			(start -8.05 5.65)
+			(end 7.95 5.65)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "30195a02-0844-43da-b557-cf11c520adc5")
+			(uuid "a42f2c05-0a8b-46aa-b03a-a806bd8912b1")
 		)
 		(fp_line
 			(start -8.05 -5.65)
@@ -3696,14 +3696,14 @@
 			(uuid "21245d45-fd59-4315-a381-2e92fae665e5")
 		)
 		(fp_line
-			(start -8.05 5.65)
-			(end 7.95 5.65)
+			(start -8.05 -5.65)
+			(end -8.05 5.65)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "a42f2c05-0a8b-46aa-b03a-a806bd8912b1")
+			(uuid "30195a02-0844-43da-b557-cf11c520adc5")
 		)
 		(fp_rect
 			(start -8.55 -5.9)
@@ -3727,17 +3727,6 @@
 			(uuid "f919d5c8-affb-4e6b-9ff3-c97cb6403dd9")
 		)
 		(fp_rect
-			(start -8.3 -1.4)
-			(end -5.8 1.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "483ec58f-b422-40e3-b66d-cec437da2fc2")
-		)
-		(fp_rect
 			(start -5.8 -4.75)
 			(end 7.7 4.75)
 			(stroke
@@ -3748,8 +3737,19 @@
 			(layer "F.Fab")
 			(uuid "7981553d-a1cd-416a-a61c-22c6849f1514")
 		)
+		(fp_rect
+			(start -8.3 -1.4)
+			(end -5.8 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "483ec58f-b422-40e3-b66d-cec437da2fc2")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 1 0 0)
+			(at 1 0 180)
 			(layer "F.Fab")
 			(uuid "ed04f32c-3226-410b-abb6-11a374671673")
 			(effects
@@ -3760,7 +3760,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -6.55 0)
+			(at -6.55 0 180)
 			(size 2.3 3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Input protection, 24 V to 5 V/VIN_PROT")
@@ -3769,7 +3769,7 @@
 			(uuid "047dba40-0ac4-44c6-83ce-a11320280e24")
 		)
 		(pad "2" smd rect
-			(at 3.05 0)
+			(at 3.05 0 180)
 			(size 9.3 10.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -3782,11 +3782,11 @@
 	(footprint "Inductor_SMD:L_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "27b90ab1-ff00-4791-825e-ffd5a01425f8")
-		(at 74.195 95.825)
+		(at 195.1 134.9 180)
 		(descr "Inductor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor")
 		(property "Reference" "L4"
-			(at 0 -1.17 0)
+			(at 0 -1.17 180)
 			(layer "F.SilkS")
 			(uuid "0288cb0c-5eac-4e89-8c57-6f1e09f39545")
 			(effects
@@ -3797,7 +3797,7 @@
 			)
 		)
 		(property "Value" "68n"
-			(at 0 1.17 0)
+			(at 0 1.17 180)
 			(layer "F.Fab")
 			(uuid "ca3291af-8448-4665-9dfc-4ae7fc54b301")
 			(effects
@@ -3808,7 +3808,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5212c2ce-ba23-4b22-9183-93ccc6107296")
@@ -3819,7 +3819,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c342c979-d57e-44c4-8a4e-33578d133a9a")
@@ -3830,7 +3830,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "02e7f09f-e647-4407-8f99-7b2c5a7cd0c5")
@@ -3842,7 +3842,7 @@
 			)
 		)
 		(property "MPN" "Murata LQG15HS68NJ02D"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3855,7 +3855,7 @@
 			)
 		)
 		(property "LCSC" "C98000"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3902,7 +3902,7 @@
 			(uuid "88d2ed46-570b-49ce-b84d-adde1a0641af")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "463f8271-15ac-4951-a5e8-7f281fcc3e1d")
 			(effects
@@ -3913,7 +3913,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.485 0)
+			(at -0.485 0 180)
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3923,7 +3923,7 @@
 			(uuid "30a788b0-ff12-4046-9a0e-e98447c2f60e")
 		)
 		(pad "2" smd roundrect
-			(at 0.485 0)
+			(at 0.485 0 180)
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3948,11 +3948,11 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2cddb702-a75c-4b9b-a7e3-86eb1d1bbad7")
-		(at 74.195 97.815)
+		(at 193.5 129.6 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R26"
-			(at 0 -1.17 0)
+			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(uuid "b1930ea8-041b-4b50-89c1-5742179d9ca9")
 			(effects
@@ -3963,7 +3963,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 0 1.17 0)
+			(at 0 1.17 270)
 			(layer "F.Fab")
 			(uuid "fb5962d9-fc91-42a5-881f-59e2b66d1525")
 			(effects
@@ -3974,7 +3974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d36491b6-90e6-482b-a641-de8549362c76")
@@ -3985,7 +3985,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7d82b55e-798e-4199-a08d-546c95670154")
@@ -3996,7 +3996,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ae4af583-bd47-426d-b6c1-fd14b5b9b6c6")
@@ -4020,16 +4020,6 @@
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.153641 -0.38)
-			(end 0.153641 -0.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9369ffce-3d75-4fa3-8e6f-5cad49bebad5")
-		)
-		(fp_line
 			(start -0.153641 0.38)
 			(end 0.153641 0.38)
 			(stroke
@@ -4038,6 +4028,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "a3abebd7-6a13-4eca-8c2e-fd1b40fa8f6c")
+		)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9369ffce-3d75-4fa3-8e6f-5cad49bebad5")
 		)
 		(fp_rect
 			(start -0.93 -0.47)
@@ -4062,7 +4062,7 @@
 			(uuid "68b3493b-60d5-47d5-8b38-0f2b6965a9e1")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "8be93bb8-9d14-47b2-aa1a-1b6f0532685f")
 			(effects
@@ -4073,7 +4073,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 270)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4082,7 +4082,7 @@
 			(uuid "b5ec5d68-f07c-461f-b112-a482c0c3ad6f")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 270)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4106,11 +4106,11 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "2f24aac1-071b-4b57-877d-7aedb952ea13")
-		(at 67.765 54.215)
+		(at 174.6 95 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C9"
-			(at 0 -1.85 0)
+			(at 0 -1.85 270)
 			(layer "F.SilkS")
 			(uuid "70fc53f1-25bc-41d1-b4cf-11e3463933e8")
 			(effects
@@ -4121,7 +4121,7 @@
 			)
 		)
 		(property "Value" "22u 25V"
-			(at 0 1.85 0)
+			(at 0 1.85 270)
 			(layer "F.Fab")
 			(uuid "6b0cbd0c-e64a-4e9c-83d6-68aea8649341")
 			(effects
@@ -4132,7 +4132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "577d73e7-c68c-4d1f-bcf3-6ff5fc9303f9")
@@ -4143,7 +4143,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4c2f8592-8e63-428e-81bd-ce5725edf1ec")
@@ -4154,7 +4154,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "093d3d31-0850-4025-aadc-d99553fb267f")
@@ -4166,7 +4166,7 @@
 			)
 		)
 		(property "LCSC" "C12891"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4191,16 +4191,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "988a0c72-892b-4127-b421-f07cd35d5487")
-		)
-		(fp_line
 			(start -0.711252 0.91)
 			(end 0.711252 0.91)
 			(stroke
@@ -4209,6 +4199,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "54428918-4167-4aeb-86f5-2f5fff8df8ca")
+		)
+		(fp_line
+			(start -0.711252 -0.91)
+			(end 0.711252 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "988a0c72-892b-4127-b421-f07cd35d5487")
 		)
 		(fp_rect
 			(start -2.3 -1.15)
@@ -4233,7 +4233,7 @@
 			(uuid "22b45767-07bb-4206-9b11-23df9bfea894")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "b246d9d7-28bc-4588-a6eb-2915c7b022ec")
 			(effects
@@ -4244,7 +4244,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.475 0)
+			(at -1.475 0 270)
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -4253,7 +4253,7 @@
 			(uuid "59e0c209-360b-4c36-b72d-badbe4e22bde")
 		)
 		(pad "2" smd roundrect
-			(at 1.475 0)
+			(at 1.475 0 270)
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -4277,11 +4277,11 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "345438d6-3b3e-442a-a605-385460f6872f")
-		(at 73.415 47.965)
+		(at 192.6 84.6 180)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 0 -2.3 0)
+			(at 0 -2.3 180)
 			(layer "F.SilkS")
 			(uuid "7a9d1711-aeeb-4518-b896-f9d231079c43")
 			(effects
@@ -4292,7 +4292,7 @@
 			)
 		)
 		(property "Value" "4.7u 100V"
-			(at 0 2.3 0)
+			(at 0 2.3 180)
 			(layer "F.Fab")
 			(uuid "07734784-d705-473c-af94-600a3c4a9dc0")
 			(effects
@@ -4303,7 +4303,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6f18a9ff-c052-49f1-a7ea-22c230ec6e29")
@@ -4314,7 +4314,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99f4e0c4-2098-421a-8f77-89392ed62549")
@@ -4325,7 +4325,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e977713e-ca31-4ce0-9388-45580618fe8e")
@@ -4337,7 +4337,7 @@
 			)
 		)
 		(property "LCSC" "C2840282"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4362,16 +4362,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.711252 -1.36)
-			(end 0.711252 -1.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "304e5bc2-07c9-4148-857d-efeb4feea63c")
-		)
-		(fp_line
 			(start -0.711252 1.36)
 			(end 0.711252 1.36)
 			(stroke
@@ -4380,6 +4370,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "cfa53453-4b48-4509-9ca9-674abc1ef824")
+		)
+		(fp_line
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "304e5bc2-07c9-4148-857d-efeb4feea63c")
 		)
 		(fp_rect
 			(start -2.3 -1.6)
@@ -4404,7 +4404,7 @@
 			(uuid "fa29714b-864e-461c-95cc-27a8737b453c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "7296423c-f3a3-4e03-8ca7-595a994e8c7d")
 			(effects
@@ -4415,7 +4415,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.475 0)
+			(at -1.475 0 180)
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -4424,7 +4424,7 @@
 			(uuid "24e9a84b-3043-4fc9-a94f-6bde1a574044")
 		)
 		(pad "2" smd roundrect
-			(at 1.475 0)
+			(at 1.475 0 180)
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -4448,11 +4448,11 @@
 	(footprint "Package_TO_SOT_SMD:SOT-583-8"
 		(layer "F.Cu")
 		(uuid "38155807-9ebc-4c6a-854c-0be808668d3a")
-		(at 92.685 99.93)
+		(at 137.3 65.599999 180)
 		(descr "https://www.ti.com/lit/ds/symlink/tps62933.pdf")
 		(tags "SOT-583-8")
 		(property "Reference" "U2"
-			(at 0 -2.2 0)
+			(at 0 -2.2 180)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "b164e35f-49b3-43b5-90bb-ab4c6f57b47b")
@@ -4464,7 +4464,7 @@
 			)
 		)
 		(property "Value" "TPS2116DRLR"
-			(at 0 2.8 0)
+			(at 0 2.8 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "d789a772-77a5-46d0-8ccb-b8bd1d179d8a")
@@ -4476,7 +4476,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2116.pdf"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4489,7 +4489,7 @@
 			)
 		)
 		(property "Description" "2 Channnels Power Mux with Manual and Priority Switchover, 1.6-5.5V Input Voltage, 2.5A Output Current, Ron 40 mOhm, SOT-583-8"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4502,7 +4502,7 @@
 			)
 		)
 		(property "LCSC" "C3235557"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4527,16 +4527,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.65 -1.16)
-			(end -0.4 -1.16)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "80e178e8-e42d-4348-9f2f-6b466d85012a")
-		)
-		(fp_line
 			(start 0.65 1.16)
 			(end -0.65 1.16)
 			(stroke
@@ -4545,6 +4535,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "3e3d7285-99e6-46dd-985d-cb904e68894b")
+		)
+		(fp_line
+			(start 0.65 -1.16)
+			(end -0.4 -1.16)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "80e178e8-e42d-4348-9f2f-6b466d85012a")
 		)
 		(fp_poly
 			(pts
@@ -4559,24 +4559,14 @@
 			(uuid "86b8915c-97ef-451c-8bf6-158944f01660")
 		)
 		(fp_line
-			(start -1.32 -1.3)
-			(end 1.32 -1.3)
+			(start 1.32 1.3)
+			(end -1.32 1.3)
 			(stroke
 				(width 0.05)
 				(type default)
 			)
 			(layer "F.CrtYd")
-			(uuid "7649069d-d597-4464-a317-901c580cd996")
-		)
-		(fp_line
-			(start -1.32 1.3)
-			(end -1.32 -1.3)
-			(stroke
-				(width 0.05)
-				(type default)
-			)
-			(layer "F.CrtYd")
-			(uuid "22eb79d8-bbdb-4bea-bc17-c647a9c63723")
+			(uuid "d4fe3b28-e9e4-4fba-a290-f886c12d608d")
 		)
 		(fp_line
 			(start 1.32 -1.3)
@@ -4589,44 +4579,34 @@
 			(uuid "329d6800-3aaa-4f3b-898e-bc972fe38ab4")
 		)
 		(fp_line
-			(start 1.32 1.3)
-			(end -1.32 1.3)
+			(start -1.32 1.3)
+			(end -1.32 -1.3)
 			(stroke
 				(width 0.05)
 				(type default)
 			)
 			(layer "F.CrtYd")
-			(uuid "d4fe3b28-e9e4-4fba-a290-f886c12d608d")
+			(uuid "22eb79d8-bbdb-4bea-bc17-c647a9c63723")
 		)
 		(fp_line
-			(start -0.6 -0.75)
-			(end -0.6 1.05)
+			(start -1.32 -1.3)
+			(end 1.32 -1.3)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type default)
 			)
-			(layer "F.Fab")
-			(uuid "4eafdaf8-ce98-4081-a8f3-5cfac13e1969")
+			(layer "F.CrtYd")
+			(uuid "7649069d-d597-4464-a317-901c580cd996")
 		)
 		(fp_line
-			(start -0.6 1.05)
+			(start 0.6 -1.05)
 			(end 0.6 1.05)
 			(stroke
 				(width 0.1)
 				(type default)
 			)
 			(layer "F.Fab")
-			(uuid "06f20c7b-ff10-4cd4-84a6-ebd8b3332963")
-		)
-		(fp_line
-			(start -0.3 -1.05)
-			(end -0.6 -0.75)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "34cfcf02-0454-4a78-88af-53c5f6ab0d75")
+			(uuid "0b40f60a-498d-4455-bd7d-833fc73b7522")
 		)
 		(fp_line
 			(start 0.6 -1.05)
@@ -4639,17 +4619,37 @@
 			(uuid "ce5bf692-7337-4474-870a-a224a247917b")
 		)
 		(fp_line
-			(start 0.6 -1.05)
+			(start -0.3 -1.05)
+			(end -0.6 -0.75)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "34cfcf02-0454-4a78-88af-53c5f6ab0d75")
+		)
+		(fp_line
+			(start -0.6 1.05)
 			(end 0.6 1.05)
 			(stroke
 				(width 0.1)
 				(type default)
 			)
 			(layer "F.Fab")
-			(uuid "0b40f60a-498d-4455-bd7d-833fc73b7522")
+			(uuid "06f20c7b-ff10-4cd4-84a6-ebd8b3332963")
+		)
+		(fp_line
+			(start -0.6 -0.75)
+			(end -0.6 1.05)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "4eafdaf8-ce98-4081-a8f3-5cfac13e1969")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "1dba6592-3dfb-4673-a58c-59db2e88698c")
@@ -4661,7 +4661,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.74 -0.75)
+			(at -0.74 -0.75 180)
 			(size 0.67 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4672,7 +4672,7 @@
 			(uuid "e8e46a61-20db-4da3-bb66-965ea4cf0b31")
 		)
 		(pad "2" smd roundrect
-			(at -0.74 -0.25)
+			(at -0.74 -0.25 180)
 			(size 0.67 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4683,7 +4683,7 @@
 			(uuid "00eed737-6389-4d7a-a37b-0e08a6d6cba8")
 		)
 		(pad "3" smd roundrect
-			(at -0.74 0.25)
+			(at -0.74 0.25 180)
 			(size 0.67 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4694,7 +4694,7 @@
 			(uuid "da6c41e1-e658-475e-b779-eaff0a86bfbe")
 		)
 		(pad "4" smd roundrect
-			(at -0.74 0.75)
+			(at -0.74 0.75 180)
 			(size 0.67 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4705,7 +4705,7 @@
 			(uuid "a8a6bf99-d689-4121-b0a3-5d26bd7fe90c")
 		)
 		(pad "5" smd roundrect
-			(at 0.74 0.75)
+			(at 0.74 0.75 180)
 			(size 0.67 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4716,7 +4716,7 @@
 			(uuid "fd8f43be-9633-4561-a3c1-d80dde47382a")
 		)
 		(pad "6" smd roundrect
-			(at 0.74 0.25)
+			(at 0.74 0.25 180)
 			(size 0.67 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4727,7 +4727,7 @@
 			(uuid "a1fa7a35-f205-4992-bcdd-22abf31428d7")
 		)
 		(pad "7" smd roundrect
-			(at 0.74 -0.25)
+			(at 0.74 -0.25 180)
 			(size 0.67 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4738,7 +4738,7 @@
 			(uuid "d334f5a4-8b14-405d-8254-0879cf8b8ac7")
 		)
 		(pad "8" smd roundrect
-			(at 0.74 -0.75)
+			(at 0.74 -0.75 180)
 			(size 0.67 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1666666667)
@@ -4764,7 +4764,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "3841e089-ef67-44a5-b7d6-65589f1ec76b")
-		(at 51.105 37.325)
+		(at 176 83.65)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R6"
@@ -4922,11 +4922,11 @@
 	(footprint "Inductor_SMD:L_Sunlord_SWPA4030S"
 		(layer "F.Cu")
 		(uuid "3d1678eb-c424-4add-899f-4433f24848d2")
-		(at 79.065 55.195)
+		(at 197.5 85.6 -90)
 		(descr "Inductor, Sunlord, SWPA4030S, 4.0x4.0x3.0mm, (https://www.sunlordinc.com/UploadFiles/PDF_Cat/20120704094224784.pdf)")
 		(tags "swpa")
 		(property "Reference" "L1"
-			(at 0 -2.95 0)
+			(at 0 -2.95 270)
 			(layer "F.SilkS")
 			(uuid "8d01e091-155a-4ab2-8020-8269231448df")
 			(effects
@@ -4937,7 +4937,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 0 2.95 0)
+			(at 0 2.95 270)
 			(layer "F.Fab")
 			(uuid "5efe422a-8415-402a-9d97-559c147e5e1d")
 			(effects
@@ -4948,7 +4948,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2f0da8e0-a90c-4c64-a4fc-eb7e6d6f7411")
@@ -4959,7 +4959,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ed93503d-a0d2-4048-9d5f-4230220e2466")
@@ -4970,7 +4970,7 @@
 			)
 		)
 		(property "KiLib_Generator" "inductor/SMD"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d95f83ef-2fc4-4e4d-8cb9-7fc313b006aa")
@@ -4982,7 +4982,7 @@
 			)
 		)
 		(property "LCSC" "C57269"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5007,16 +5007,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.11 -2.11)
-			(end 2.11 -2.11)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "903ea9de-d4f0-46e6-a471-d564e6b9c139")
-		)
-		(fp_line
 			(start 2.11 2.11)
 			(end -2.11 2.11)
 			(stroke
@@ -5027,54 +5017,14 @@
 			(uuid "504722bc-6cbb-4f97-8534-e4dffe5feff9")
 		)
 		(fp_line
-			(start -2.3 -2.1)
-			(end -2.25 -2.1)
+			(start -2.11 -2.11)
+			(end 2.11 -2.11)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "76682105-455e-4126-b5e2-edd4d72fda30")
-		)
-		(fp_line
-			(start -2.3 2.1)
-			(end -2.3 -2.1)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "550dbd26-1eb0-4452-9626-1c614f457cd1")
-		)
-		(fp_line
-			(start -2.25 -2.25)
-			(end 2.25 -2.25)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "8b104caf-c69c-45bb-83f3-70da7ba46999")
-		)
-		(fp_line
-			(start -2.25 -2.1)
-			(end -2.25 -2.25)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "1a0911aa-6caf-414c-b4ce-1968cf13608f")
-		)
-		(fp_line
-			(start -2.25 2.1)
-			(end -2.3 2.1)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "a4e3ddb7-e678-4e21-9f7f-40582ccddd80")
+			(layer "F.SilkS")
+			(uuid "903ea9de-d4f0-46e6-a471-d564e6b9c139")
 		)
 		(fp_line
 			(start -2.25 2.25)
@@ -5087,24 +5037,34 @@
 			(uuid "0c24e484-b296-4bc2-90a7-bbd056f51432")
 		)
 		(fp_line
-			(start 2.25 -2.25)
-			(end 2.25 -2.1)
+			(start 2.25 2.25)
+			(end -2.25 2.25)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "06f6f41c-7898-4173-8890-ea86043ba895")
+			(uuid "ccebdee6-1ff2-45c7-a013-00fcc9b42fb2")
 		)
 		(fp_line
-			(start 2.25 -2.1)
-			(end 2.3 -2.1)
+			(start -2.3 2.1)
+			(end -2.3 -2.1)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "066877db-0253-4233-9d10-760fa49b7522")
+			(uuid "550dbd26-1eb0-4452-9626-1c614f457cd1")
+		)
+		(fp_line
+			(start -2.25 2.1)
+			(end -2.3 2.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a4e3ddb7-e678-4e21-9f7f-40582ccddd80")
 		)
 		(fp_line
 			(start 2.25 2.1)
@@ -5117,14 +5077,44 @@
 			(uuid "43818f1c-848a-47c6-935d-36e585d399c4")
 		)
 		(fp_line
-			(start 2.25 2.25)
-			(end -2.25 2.25)
+			(start 2.3 2.1)
+			(end 2.25 2.1)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "ccebdee6-1ff2-45c7-a013-00fcc9b42fb2")
+			(uuid "b3ab33da-4f6c-4f6e-8457-bbc7ce2621c1")
+		)
+		(fp_line
+			(start -2.3 -2.1)
+			(end -2.25 -2.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "76682105-455e-4126-b5e2-edd4d72fda30")
+		)
+		(fp_line
+			(start -2.25 -2.1)
+			(end -2.25 -2.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1a0911aa-6caf-414c-b4ce-1968cf13608f")
+		)
+		(fp_line
+			(start 2.25 -2.1)
+			(end 2.3 -2.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "066877db-0253-4233-9d10-760fa49b7522")
 		)
 		(fp_line
 			(start 2.3 -2.1)
@@ -5137,14 +5127,24 @@
 			(uuid "923c1747-fe94-4c5f-9662-137f47ad0e93")
 		)
 		(fp_line
-			(start 2.3 2.1)
-			(end 2.25 2.1)
+			(start -2.25 -2.25)
+			(end 2.25 -2.25)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "b3ab33da-4f6c-4f6e-8457-bbc7ce2621c1")
+			(uuid "8b104caf-c69c-45bb-83f3-70da7ba46999")
+		)
+		(fp_line
+			(start 2.25 -2.25)
+			(end 2.25 -2.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "06f6f41c-7898-4173-8890-ea86043ba895")
 		)
 		(fp_rect
 			(start -2 -2)
@@ -5158,7 +5158,7 @@
 			(uuid "57a9f815-edeb-49f3-905b-f3561335cca9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "cc78e0f6-c12e-4d88-a900-3f45184add31")
 			(effects
@@ -5169,7 +5169,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.5 0)
+			(at -1.5 0 270)
 			(size 1.1 3.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.227273)
@@ -5179,7 +5179,7 @@
 			(uuid "aca82370-a817-49a5-b4ad-af14c1098415")
 		)
 		(pad "2" smd roundrect
-			(at 1.5 0)
+			(at 1.5 0 270)
 			(size 1.1 3.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.227273)
@@ -5204,7 +5204,7 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "448b9809-011d-4fa3-8151-2c9c083d65f8")
-		(at 88.515 84.005)
+		(at 141.5 69.4)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C11"
@@ -5747,11 +5747,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "46a53145-55ca-4cf6-9100-0381a2c2189c")
-		(at 77.675 110.465)
+		(at 197.2 130.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R25"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "f3aca691-43f9-445e-af43-8dabc1aa2b47")
 			(effects
@@ -5762,7 +5762,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "1c95c57b-f13c-4e21-bb99-c97005b7fb52")
 			(effects
@@ -5773,7 +5773,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c2593e91-7484-432d-8a8e-a22cdd77f499")
@@ -5784,7 +5784,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1284e7fc-6b6d-4057-b45c-fb3136c0a0d5")
@@ -5795,7 +5795,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c1aea251-167c-4c64-9c38-3e828774c0af")
@@ -5861,7 +5861,7 @@
 			(uuid "5e2d3102-7ff3-40e4-af94-4aa73d175a19")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "a18ddde0-0795-42ef-8fec-39973f201bd0")
 			(effects
@@ -5872,7 +5872,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -5881,7 +5881,7 @@
 			(uuid "67214733-e3c9-48fd-8ec4-63b1701dc153")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -5905,7 +5905,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "473c25a8-dbb2-4415-be55-0caa184dc7fa")
-		(at 51.105 34.815)
+		(at 183.2 83.65)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R5"
@@ -6713,7 +6713,7 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "4a913a04-7c78-44e1-8cd7-bc53fb812a8c")
-		(at 88.515 90.705)
+		(at 146 81.9)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C16"
@@ -6884,11 +6884,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5051edf1-6c07-4e9b-8b1d-15c63d4452f2")
-		(at 69.655 105.445)
+		(at 184.6 100 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C24"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "f9ddf165-7963-4a8f-adb9-b7ca9bda481a")
 			(effects
@@ -6899,7 +6899,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "91eeae89-460f-451b-afa7-74870eb4b11c")
 			(effects
@@ -6910,7 +6910,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7282d3e7-d0c6-4d50-9849-30f785cd7b50")
@@ -6921,7 +6921,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e3fa0d84-1d20-4a96-a9c5-708e649283b6")
@@ -6932,7 +6932,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "790d3eab-79d1-4391-b38b-deb98b37436e")
@@ -6998,7 +6998,7 @@
 			(uuid "e940d8b1-998d-44f3-8a88-55fdd926e77d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "6ffab4d2-c5f3-47ba-a0f8-e0ee299a9c31")
 			(effects
@@ -7009,7 +7009,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7018,7 +7018,7 @@
 			(uuid "2e8ca1a5-e748-4e61-b656-386a320a1767")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7042,7 +7042,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "53b038ca-c3ff-4ea9-8518-1bad87face77")
-		(at 51.105 73.915)
+		(at 105.4 87.1)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R21"
@@ -7200,7 +7200,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "547a098f-a3bf-4922-97c2-969af90d9a6b")
-		(at 51.105 71.405)
+		(at 172 107.2)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R20"
@@ -7358,11 +7358,11 @@
 	(footprint "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias"
 		(layer "F.Cu")
 		(uuid "56696f14-7250-44c3-a183-45bcfe6233c8")
-		(at 80.465 49.2)
+		(at 181.4 87.6 180)
 		(descr "SOIC, 8 Pin (http://www.allegromicro.com/~/media/Files/Datasheets/A4950-Datasheet.ashx#page=8)")
 		(tags "SOIC SO")
 		(property "Reference" "U1"
-			(at 0 -3.4 0)
+			(at 0 -3.4 180)
 			(layer "F.SilkS")
 			(uuid "8de2a786-d975-4adf-b51e-f05d26bb3cb6")
 			(effects
@@ -7373,7 +7373,7 @@
 			)
 		)
 		(property "Value" "LMR38020SDDAR"
-			(at 0 3.4 0)
+			(at 0 3.4 180)
 			(layer "F.Fab")
 			(uuid "d3e7fbfd-af92-4dd4-9d9d-753e32a993b2")
 			(effects
@@ -7384,7 +7384,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr38020.pdf"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1b7bcd01-384d-4881-a879-7751456415a1")
@@ -7395,7 +7395,7 @@
 			)
 		)
 		(property "Description" "TI LMR38020 4.2-80 V, 2 A synchronous buck, HSOIC-8 (DDA), PFM + spread spectrum"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7f4a58bd-ea13-47e7-8e06-6bd65c1d029b")
@@ -7406,7 +7406,7 @@
 			)
 		)
 		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "129c291b-cfc4-4d4a-83e9-9f04c446df8f")
@@ -7418,7 +7418,7 @@
 			)
 		)
 		(property "LCSC" "C3192337"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -7442,44 +7442,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.06 -2.56)
-			(end 2.06 -2.56)
+			(start 2.06 2.56)
+			(end -2.06 2.56)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "0065eb14-556a-4edb-9ebc-c00c443f2462")
-		)
-		(fp_line
-			(start -2.06 -2.465)
-			(end -2.06 -2.56)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0d932d4a-b46c-4e37-ad5b-eb05fd60227a")
-		)
-		(fp_line
-			(start -2.06 2.56)
-			(end -2.06 2.465)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5bb0944d-4c72-4708-9937-3143cc7d6239")
-		)
-		(fp_line
-			(start 2.06 -2.56)
-			(end 2.06 -2.465)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b1be1254-cea5-4ce2-b0f8-9da36dbc19f6")
+			(uuid "9c53b57a-a9df-4543-9364-ddec9ba124d1")
 		)
 		(fp_line
 			(start 2.06 2.465)
@@ -7492,14 +7462,44 @@
 			(uuid "27a45738-4070-4e34-b885-c5eb96add195")
 		)
 		(fp_line
-			(start 2.06 2.56)
-			(end -2.06 2.56)
+			(start 2.06 -2.56)
+			(end 2.06 -2.465)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9c53b57a-a9df-4543-9364-ddec9ba124d1")
+			(uuid "b1be1254-cea5-4ce2-b0f8-9da36dbc19f6")
+		)
+		(fp_line
+			(start -2.06 2.56)
+			(end -2.06 2.465)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5bb0944d-4c72-4708-9937-3143cc7d6239")
+		)
+		(fp_line
+			(start -2.06 -2.465)
+			(end -2.06 -2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0d932d4a-b46c-4e37-ad5b-eb05fd60227a")
+		)
+		(fp_line
+			(start -2.06 -2.56)
+			(end 2.06 -2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0065eb14-556a-4edb-9ebc-c00c443f2462")
 		)
 		(fp_poly
 			(pts
@@ -7514,104 +7514,14 @@
 			(uuid "646ff027-0e6f-4850-96ae-88bd49768978")
 		)
 		(fp_line
-			(start -3.7 -2.46)
-			(end -2.2 -2.46)
+			(start 3.7 2.46)
+			(end 2.2 2.46)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "ca142fcf-7cc8-464c-ba5e-95d64e42d010")
-		)
-		(fp_line
-			(start -3.7 2.46)
-			(end -3.7 -2.46)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "9b830a9a-0c2b-4b89-abe9-3cafd6496e89")
-		)
-		(fp_line
-			(start -2.2 -2.7)
-			(end 2.2 -2.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "91956b1c-f65c-4034-89ed-f6d8725e000b")
-		)
-		(fp_line
-			(start -2.2 -2.46)
-			(end -2.2 -2.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "1fec3df9-d821-4a5c-b64e-5ef013626f2d")
-		)
-		(fp_line
-			(start -2.2 2.46)
-			(end -3.7 2.46)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "0062ab71-af4a-4f20-a6e1-b2b21f5e39e2")
-		)
-		(fp_line
-			(start -2.2 2.7)
-			(end -2.2 2.46)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "30ea865b-1ee2-4e99-8ba4-122679f4c924")
-		)
-		(fp_line
-			(start 2.2 -2.7)
-			(end 2.2 -2.46)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "c8f85728-f0fb-407e-a073-52569554dd49")
-		)
-		(fp_line
-			(start 2.2 -2.46)
-			(end 3.7 -2.46)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "b985d30e-27d7-4712-9055-7ba118aa111e")
-		)
-		(fp_line
-			(start 2.2 2.46)
-			(end 2.2 2.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "e14933f8-f881-44b2-8729-fc3fd47463a9")
-		)
-		(fp_line
-			(start 2.2 2.7)
-			(end -2.2 2.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "f31f06a9-d47a-4ec2-bcb5-13c8506ac53f")
+			(uuid "83c827af-f0db-4079-8600-3f0b56a71572")
 		)
 		(fp_line
 			(start 3.7 -2.46)
@@ -7624,14 +7534,104 @@
 			(uuid "712298b6-8ed8-46ea-b8d8-5b6bcba5626e")
 		)
 		(fp_line
-			(start 3.7 2.46)
-			(end 2.2 2.46)
+			(start 2.2 2.7)
+			(end -2.2 2.7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "83c827af-f0db-4079-8600-3f0b56a71572")
+			(uuid "f31f06a9-d47a-4ec2-bcb5-13c8506ac53f")
+		)
+		(fp_line
+			(start 2.2 2.46)
+			(end 2.2 2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e14933f8-f881-44b2-8729-fc3fd47463a9")
+		)
+		(fp_line
+			(start 2.2 -2.46)
+			(end 3.7 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b985d30e-27d7-4712-9055-7ba118aa111e")
+		)
+		(fp_line
+			(start 2.2 -2.7)
+			(end 2.2 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c8f85728-f0fb-407e-a073-52569554dd49")
+		)
+		(fp_line
+			(start -2.2 2.7)
+			(end -2.2 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "30ea865b-1ee2-4e99-8ba4-122679f4c924")
+		)
+		(fp_line
+			(start -2.2 2.46)
+			(end -3.7 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0062ab71-af4a-4f20-a6e1-b2b21f5e39e2")
+		)
+		(fp_line
+			(start -2.2 -2.46)
+			(end -2.2 -2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1fec3df9-d821-4a5c-b64e-5ef013626f2d")
+		)
+		(fp_line
+			(start -2.2 -2.7)
+			(end 2.2 -2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "91956b1c-f65c-4034-89ed-f6d8725e000b")
+		)
+		(fp_line
+			(start -3.7 2.46)
+			(end -3.7 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9b830a9a-0c2b-4b89-abe9-3cafd6496e89")
+		)
+		(fp_line
+			(start -3.7 -2.46)
+			(end -2.2 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ca142fcf-7cc8-464c-ba5e-95d64e42d010")
 		)
 		(fp_poly
 			(pts
@@ -7646,7 +7646,7 @@
 			(uuid "b64ce85e-2cf3-43f6-8a8c-b59b4596ba8d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "57ab6b4f-e6ab-47d8-979c-77536353a82b")
 			(effects
@@ -7657,35 +7657,35 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.6 -0.825)
+			(at -0.6 -0.825 180)
 			(size 1.01 1.38)
 			(layers "F.Paste")
 			(roundrect_rratio 0.247525)
 			(uuid "094a1eac-492d-422b-9ec0-2b282907e0bd")
 		)
 		(pad "" smd roundrect
-			(at -0.6 0.825)
+			(at -0.6 0.825 180)
 			(size 1.01 1.38)
 			(layers "F.Paste")
 			(roundrect_rratio 0.247525)
 			(uuid "2759d6bb-a92e-4c25-92e5-977cdd5054c1")
 		)
 		(pad "" smd roundrect
-			(at 0.6 -0.825)
+			(at 0.6 -0.825 180)
 			(size 1.01 1.38)
 			(layers "F.Paste")
 			(roundrect_rratio 0.247525)
 			(uuid "ee7a8130-5e03-40dd-b23f-69294099eef1")
 		)
 		(pad "" smd roundrect
-			(at 0.6 0.825)
+			(at 0.6 0.825 180)
 			(size 1.01 1.38)
 			(layers "F.Paste")
 			(roundrect_rratio 0.247525)
 			(uuid "abb52058-b79d-49ae-8080-8aa1fabd39b2")
 		)
 		(pad "1" smd roundrect
-			(at -2.475 -1.905)
+			(at -2.475 -1.905 180)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7695,7 +7695,7 @@
 			(uuid "1623bfe9-b7a0-4458-8bde-46ad7499a090")
 		)
 		(pad "2" smd roundrect
-			(at -2.475 -0.635)
+			(at -2.475 -0.635 180)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7705,7 +7705,7 @@
 			(uuid "17485ab9-0473-453f-9190-cf1cb197398a")
 		)
 		(pad "3" smd roundrect
-			(at -2.475 0.635)
+			(at -2.475 0.635 180)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7715,7 +7715,7 @@
 			(uuid "86f666d8-2ab0-40b6-a3f6-5590e6cd1e03")
 		)
 		(pad "4" smd roundrect
-			(at -2.475 1.905)
+			(at -2.475 1.905 180)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7725,7 +7725,7 @@
 			(uuid "d0b94b95-c400-4d3e-8c56-4f9d586cdc38")
 		)
 		(pad "5" smd roundrect
-			(at 2.475 1.905)
+			(at 2.475 1.905 180)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7735,7 +7735,7 @@
 			(uuid "0be39046-cff0-475f-8480-ddb51ecdb84a")
 		)
 		(pad "6" smd roundrect
-			(at 2.475 0.635)
+			(at 2.475 0.635 180)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7745,7 +7745,7 @@
 			(uuid "81908da4-bc59-4f69-8941-0b0b86968a60")
 		)
 		(pad "7" smd roundrect
-			(at 2.475 -0.635)
+			(at 2.475 -0.635 180)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7755,7 +7755,7 @@
 			(uuid "26cb2c0a-805c-4c7e-a948-744a08a184b2")
 		)
 		(pad "8" smd roundrect
-			(at 2.475 -1.905)
+			(at 2.475 -1.905 180)
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -7765,7 +7765,7 @@
 			(uuid "129f766d-3830-40e0-9ed9-63d4a60f3828")
 		)
 		(pad "9" thru_hole circle
-			(at -0.7 -1.2)
+			(at -0.7 -1.2 180)
 			(size 0.5 0.5)
 			(drill 0.2)
 			(property pad_prop_heatsink)
@@ -7777,7 +7777,7 @@
 			(uuid "a2ac2ede-4c57-4468-9625-7bcd0a152584")
 		)
 		(pad "9" thru_hole circle
-			(at -0.7 0)
+			(at -0.7 0 180)
 			(size 0.5 0.5)
 			(drill 0.2)
 			(property pad_prop_heatsink)
@@ -7789,7 +7789,7 @@
 			(uuid "9e979bd9-0c70-491a-b8a4-71cd2baee2cf")
 		)
 		(pad "9" thru_hole circle
-			(at -0.7 1.2)
+			(at -0.7 1.2 180)
 			(size 0.5 0.5)
 			(drill 0.2)
 			(property pad_prop_heatsink)
@@ -7801,7 +7801,7 @@
 			(uuid "29fe19b9-fd36-45af-87e8-069306202d87")
 		)
 		(pad "9" smd rect
-			(at 0 0)
+			(at 0 0 180)
 			(size 1.9 2.9)
 			(property pad_prop_heatsink)
 			(layers "B.Cu")
@@ -7812,7 +7812,7 @@
 			(uuid "7e5b24f1-913a-42b4-a109-1b7399a05963")
 		)
 		(pad "9" smd rect
-			(at 0 0)
+			(at 0 0 180)
 			(size 2.41 3.3)
 			(property pad_prop_heatsink)
 			(layers "F.Cu" "F.Mask")
@@ -7823,7 +7823,7 @@
 			(uuid "8b5ad969-efc2-43f3-a7d7-c8f2974ecf61")
 		)
 		(pad "9" thru_hole circle
-			(at 0.7 -1.2)
+			(at 0.7 -1.2 180)
 			(size 0.5 0.5)
 			(drill 0.2)
 			(property pad_prop_heatsink)
@@ -7835,7 +7835,7 @@
 			(uuid "3083c571-b159-435e-ac97-2e011728e4b8")
 		)
 		(pad "9" thru_hole circle
-			(at 0.7 0)
+			(at 0.7 0 180)
 			(size 0.5 0.5)
 			(drill 0.2)
 			(property pad_prop_heatsink)
@@ -7847,7 +7847,7 @@
 			(uuid "44331f6c-61e7-4581-a500-b7a4bb26e8f5")
 		)
 		(pad "9" thru_hole circle
-			(at 0.7 1.2)
+			(at 0.7 1.2 180)
 			(size 0.5 0.5)
 			(drill 0.2)
 			(property pad_prop_heatsink)
@@ -7874,7 +7874,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5cd3a073-5939-4612-b3a5-59291742e7bc")
-		(at 51.105 68.895)
+		(at 109.4 110.11)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R16"
@@ -8032,11 +8032,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "615e717c-7d74-4ecd-be40-4df4d734d6b3")
-		(at 51.105 27.285)
+		(at 183.7 92.6 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "f3bc4b13-cf6d-4a8e-a72b-c7384d38ab38")
 			(effects
@@ -8047,7 +8047,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "f96d019c-c062-4f51-a0d7-5fade48c6710")
 			(effects
@@ -8058,7 +8058,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dd3f7154-de62-4a6e-a917-36243fbb04f1")
@@ -8069,7 +8069,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "92986674-80e7-43d3-9953-2aa5c8ee43f4")
@@ -8080,7 +8080,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ef67152d-6405-4d48-b729-72ac55856ab4")
@@ -8146,7 +8146,7 @@
 			(uuid "b87e36a9-692b-4d68-8468-fdf4095fd38d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "5e4c10a4-9ec8-48af-a385-78dbdd6c10b2")
 			(effects
@@ -8157,7 +8157,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8166,7 +8166,7 @@
 			(uuid "29ea6261-bb31-474c-8910-8394183b1ba6")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8190,11 +8190,11 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-6"
 		(layer "F.Cu")
 		(uuid "644abf6d-a39d-4f94-9932-d4e9f385c814")
-		(at 88.265 100.33)
+		(at 141 75 180)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U3"
-			(at 0 -2.4 0)
+			(at 0 -2.4 180)
 			(layer "F.SilkS")
 			(uuid "27d6f4b7-87fd-49fb-a5f6-22791eae0db6")
 			(effects
@@ -8205,7 +8205,7 @@
 			)
 		)
 		(property "Value" "TPS563201DDCR"
-			(at 0 2.4 0)
+			(at 0 2.4 180)
 			(layer "F.Fab")
 			(uuid "015ebe71-77b9-424c-87ee-f578dca16ab1")
 			(effects
@@ -8216,7 +8216,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps563200.pdf"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9786aaed-19e8-4bb2-b027-4826c8d63eb1")
@@ -8227,7 +8227,7 @@
 			)
 		)
 		(property "Description" "3A Synchronous Step-Down Voltage Regulator, Adjustable Output Voltage, 4.5-17V Input Voltage, SOT-23-6"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e86d944e-741a-467f-88d1-869f28581519")
@@ -8238,7 +8238,7 @@
 			)
 		)
 		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a8fbb665-aca7-4e64-9199-2b97cb4f91d7")
@@ -8250,7 +8250,7 @@
 			)
 		)
 		(property "LCSC" "C116592"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8275,44 +8275,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.91 -1.56)
-			(end 0.91 -1.56)
+			(start 0.91 1.56)
+			(end -0.91 1.56)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "813a48ad-77a7-4e06-94c1-64513e972ff6")
-		)
-		(fp_line
-			(start -0.91 -1.51)
-			(end -0.91 -1.56)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "bf1e8094-298b-49c1-8e07-c7d1a7c00164")
-		)
-		(fp_line
-			(start -0.91 1.56)
-			(end -0.91 1.51)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a6896831-252f-45e4-8a4f-6825bb7dc198")
-		)
-		(fp_line
-			(start 0.91 -1.56)
-			(end 0.91 -1.51)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "54bfb9be-b71f-4629-aee6-e0ac5fbc70f0")
+			(uuid "973c690f-fb91-4e58-a9e6-d9df2964f81e")
 		)
 		(fp_line
 			(start 0.91 1.51)
@@ -8325,14 +8295,44 @@
 			(uuid "252b851a-fa13-412e-ae3d-ec91800a9db5")
 		)
 		(fp_line
-			(start 0.91 1.56)
-			(end -0.91 1.56)
+			(start 0.91 -1.56)
+			(end 0.91 -1.51)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "973c690f-fb91-4e58-a9e6-d9df2964f81e")
+			(uuid "54bfb9be-b71f-4629-aee6-e0ac5fbc70f0")
+		)
+		(fp_line
+			(start -0.91 1.56)
+			(end -0.91 1.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a6896831-252f-45e4-8a4f-6825bb7dc198")
+		)
+		(fp_line
+			(start -0.91 -1.51)
+			(end -0.91 -1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bf1e8094-298b-49c1-8e07-c7d1a7c00164")
+		)
+		(fp_line
+			(start -0.91 -1.56)
+			(end 0.91 -1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "813a48ad-77a7-4e06-94c1-64513e972ff6")
 		)
 		(fp_poly
 			(pts
@@ -8347,104 +8347,14 @@
 			(uuid "4eac2086-7d53-424c-81d1-ce685a67c693")
 		)
 		(fp_line
-			(start -2.05 -1.5)
-			(end -1.05 -1.5)
+			(start 2.05 1.5)
+			(end 1.05 1.5)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "c23c0eb6-37d8-4482-9941-7ce2c20ae850")
-		)
-		(fp_line
-			(start -2.05 1.5)
-			(end -2.05 -1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "d85ba58f-7d8c-4b43-a756-158670a849af")
-		)
-		(fp_line
-			(start -1.05 -1.7)
-			(end 1.05 -1.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "4efae688-37de-43be-90b5-de26ef0f8992")
-		)
-		(fp_line
-			(start -1.05 -1.5)
-			(end -1.05 -1.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "273a4f67-5168-452b-b252-414a30214c6c")
-		)
-		(fp_line
-			(start -1.05 1.5)
-			(end -2.05 1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "95e64df7-6f70-481d-b8e9-e9387939633d")
-		)
-		(fp_line
-			(start -1.05 1.7)
-			(end -1.05 1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "9f86529e-d56b-4c7c-812c-9a21d9a28cac")
-		)
-		(fp_line
-			(start 1.05 -1.7)
-			(end 1.05 -1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "f013fe14-62ea-40ee-82fd-b307f473039b")
-		)
-		(fp_line
-			(start 1.05 -1.5)
-			(end 2.05 -1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "02c85933-63ad-4fad-bfbb-895fff2cd963")
-		)
-		(fp_line
-			(start 1.05 1.5)
-			(end 1.05 1.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "ee6507ca-a05f-4691-9b1a-fc9cfd0e278f")
-		)
-		(fp_line
-			(start 1.05 1.7)
-			(end -1.05 1.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "34af1428-172d-4fd7-b5d1-2056aa1cf5b9")
+			(uuid "15a52d23-ffba-4f80-aefe-360850bb9ac4")
 		)
 		(fp_line
 			(start 2.05 -1.5)
@@ -8457,14 +8367,104 @@
 			(uuid "d8f066f5-7b1e-4396-8f99-0cc502bbb25a")
 		)
 		(fp_line
-			(start 2.05 1.5)
-			(end 1.05 1.5)
+			(start 1.05 1.7)
+			(end -1.05 1.7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "15a52d23-ffba-4f80-aefe-360850bb9ac4")
+			(uuid "34af1428-172d-4fd7-b5d1-2056aa1cf5b9")
+		)
+		(fp_line
+			(start 1.05 1.5)
+			(end 1.05 1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ee6507ca-a05f-4691-9b1a-fc9cfd0e278f")
+		)
+		(fp_line
+			(start 1.05 -1.5)
+			(end 2.05 -1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "02c85933-63ad-4fad-bfbb-895fff2cd963")
+		)
+		(fp_line
+			(start 1.05 -1.7)
+			(end 1.05 -1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f013fe14-62ea-40ee-82fd-b307f473039b")
+		)
+		(fp_line
+			(start -1.05 1.7)
+			(end -1.05 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9f86529e-d56b-4c7c-812c-9a21d9a28cac")
+		)
+		(fp_line
+			(start -1.05 1.5)
+			(end -2.05 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "95e64df7-6f70-481d-b8e9-e9387939633d")
+		)
+		(fp_line
+			(start -1.05 -1.5)
+			(end -1.05 -1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "273a4f67-5168-452b-b252-414a30214c6c")
+		)
+		(fp_line
+			(start -1.05 -1.7)
+			(end 1.05 -1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4efae688-37de-43be-90b5-de26ef0f8992")
+		)
+		(fp_line
+			(start -2.05 1.5)
+			(end -2.05 -1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d85ba58f-7d8c-4b43-a756-158670a849af")
+		)
+		(fp_line
+			(start -2.05 -1.5)
+			(end -1.05 -1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c23c0eb6-37d8-4482-9941-7ce2c20ae850")
 		)
 		(fp_poly
 			(pts
@@ -8479,7 +8479,7 @@
 			(uuid "50020a5d-7e7e-4136-aaec-2d74db473839")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "5e36c544-6011-446f-a118-054293aec34b")
 			(effects
@@ -8490,7 +8490,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8500,7 +8500,7 @@
 			(uuid "69061ee0-5859-4002-8f8d-a394b29e2129")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8510,7 +8510,7 @@
 			(uuid "a8901bd4-3c04-4859-8e87-a467c1842d6a")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8520,7 +8520,7 @@
 			(uuid "ea30ad1e-bf14-4211-a3e1-35f3ec0942b6")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8530,7 +8530,7 @@
 			(uuid "336a1047-4bff-402e-a610-b23f54dfa606")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8540,7 +8540,7 @@
 			(uuid "c542e470-28b7-4ed4-ac84-98af0eb10cdd")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 180)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8565,7 +8565,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "64948af0-9948-42e7-9bb5-4f8851e774bb")
-		(at 51.105 76.425)
+		(at 105.4 89.1)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R22"
@@ -8723,7 +8723,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "65175f28-9493-4b2c-8b8c-cc3e5ff98ee2")
-		(at 40.555 19.755)
+		(at 105.4 73.6)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C17"
@@ -8881,11 +8881,11 @@
 	(footprint "Diode_SMD:D_SMA"
 		(layer "F.Cu")
 		(uuid "680f9158-031a-400c-add4-bef7cced98da")
-		(at 57.18 55.835)
+		(at 195.5 79.6 180)
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D2"
-			(at 0 -2.5 0)
+			(at 0 -2.5 180)
 			(layer "F.SilkS")
 			(uuid "44c02229-6660-40d5-8eac-779143889a2f")
 			(effects
@@ -8896,7 +8896,7 @@
 			)
 		)
 		(property "Value" "SS210"
-			(at 0 2.6 0)
+			(at 0 2.6 180)
 			(layer "F.Fab")
 			(uuid "5924f1da-b3f7-4ab5-84ee-edb17363ad76")
 			(effects
@@ -8907,7 +8907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8920,7 +8920,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8933,7 +8933,7 @@
 			)
 		)
 		(property "LCSC" "C14996"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8958,14 +8958,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.51 -1.65)
-			(end -3.51 1.65)
+			(start -3.51 1.65)
+			(end 2 1.65)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "d965443d-6b08-4ac3-ae7d-e245449ac7a4")
+			(uuid "bd670091-51aa-4252-ae25-6c1a319eac58")
 		)
 		(fp_line
 			(start -3.51 -1.65)
@@ -8978,44 +8978,14 @@
 			(uuid "4cefa727-6c96-442b-924e-4bcf02c05a65")
 		)
 		(fp_line
-			(start -3.51 1.65)
-			(end 2 1.65)
+			(start -3.51 -1.65)
+			(end -3.51 1.65)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "bd670091-51aa-4252-ae25-6c1a319eac58")
-		)
-		(fp_line
-			(start -3.5 -1.75)
-			(end 3.5 -1.75)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "4eecc528-bfa7-4624-a370-b5df1998e178")
-		)
-		(fp_line
-			(start -3.5 1.75)
-			(end -3.5 -1.75)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "031f7d14-9845-4a68-be92-366264735910")
-		)
-		(fp_line
-			(start 3.5 -1.75)
-			(end 3.5 1.75)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "632c7e47-6b3d-42a7-844c-ce4f33765005")
+			(uuid "d965443d-6b08-4ac3-ae7d-e245449ac7a4")
 		)
 		(fp_line
 			(start 3.5 1.75)
@@ -9028,34 +8998,94 @@
 			(uuid "9f381ed1-0673-4cd8-9cb5-8d9cc4fb9f25")
 		)
 		(fp_line
-			(start -2.3 1.5)
+			(start 3.5 -1.75)
+			(end 3.5 1.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "632c7e47-6b3d-42a7-844c-ce4f33765005")
+		)
+		(fp_line
+			(start -3.5 1.75)
+			(end -3.5 -1.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "031f7d14-9845-4a68-be92-366264735910")
+		)
+		(fp_line
+			(start -3.5 -1.75)
+			(end 3.5 -1.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4eecc528-bfa7-4624-a370-b5df1998e178")
+		)
+		(fp_line
+			(start 2.3 1.5)
+			(end -2.3 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6085f6c7-5a2d-4a46-beb3-d54f48f49136")
+		)
+		(fp_line
+			(start 2.3 -1.5)
+			(end 2.3 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "412bfa6e-c767-4196-9b8b-fb24ea017cd8")
+		)
+		(fp_line
+			(start 2.3 -1.5)
 			(end -2.3 -1.5)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "8166b8ae-2fdc-4e18-9759-4c0bdccf287c")
+			(uuid "8f0f09cd-37ef-413b-919f-d871d20cf7ac")
 		)
 		(fp_line
-			(start -0.64944 -0.79908)
-			(end -0.64944 0.80112)
+			(start 0.50118 0.75032)
+			(end 0.50118 -0.79908)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "7762814b-6384-4cbe-abbf-d11822315bea")
+			(uuid "7f205912-20e0-4b27-b606-2ce3eb94281d")
+		)
+		(fp_line
+			(start 0.50118 0.00102)
+			(end 1.4994 0.00102)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a4043084-5e2c-420e-bf82-e8d1b859498f")
 		)
 		(fp_line
 			(start -0.64944 0.00102)
-			(end -1.55114 0.00102)
+			(end 0.50118 0.75032)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "060f9fa7-a433-480a-bfe3-a4ff8e851796")
+			(uuid "e2b18701-bb3a-4220-a509-423431cb3697")
 		)
 		(fp_line
 			(start -0.64944 0.00102)
@@ -9069,66 +9099,36 @@
 		)
 		(fp_line
 			(start -0.64944 0.00102)
-			(end 0.50118 0.75032)
+			(end -1.55114 0.00102)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "e2b18701-bb3a-4220-a509-423431cb3697")
+			(uuid "060f9fa7-a433-480a-bfe3-a4ff8e851796")
 		)
 		(fp_line
-			(start 0.50118 0.00102)
-			(end 1.4994 0.00102)
+			(start -0.64944 -0.79908)
+			(end -0.64944 0.80112)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "a4043084-5e2c-420e-bf82-e8d1b859498f")
+			(uuid "7762814b-6384-4cbe-abbf-d11822315bea")
 		)
 		(fp_line
-			(start 0.50118 0.75032)
-			(end 0.50118 -0.79908)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "7f205912-20e0-4b27-b606-2ce3eb94281d")
-		)
-		(fp_line
-			(start 2.3 -1.5)
+			(start -2.3 1.5)
 			(end -2.3 -1.5)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "8f0f09cd-37ef-413b-919f-d871d20cf7ac")
-		)
-		(fp_line
-			(start 2.3 -1.5)
-			(end 2.3 1.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "412bfa6e-c767-4196-9b8b-fb24ea017cd8")
-		)
-		(fp_line
-			(start 2.3 1.5)
-			(end -2.3 1.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "6085f6c7-5a2d-4a46-beb3-d54f48f49136")
+			(uuid "8166b8ae-2fdc-4e18-9759-4c0bdccf287c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -2.5 0)
+			(at 0 -2.5 180)
 			(layer "F.Fab")
 			(uuid "46ed046d-179e-4abf-ba4b-a65fb0690d9b")
 			(effects
@@ -9139,7 +9139,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -2 0)
+			(at -2 0 180)
 			(size 2.5 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1388888889)
@@ -9149,7 +9149,7 @@
 			(uuid "c75f9970-bcfe-48b0-9722-0fc85b28a5c5")
 		)
 		(pad "2" smd roundrect
-			(at 2 0)
+			(at 2 0 180)
 			(size 2.5 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1388888889)
@@ -9174,7 +9174,7 @@
 	(footprint "Inductor_SMD:L_Sunlord_SWPA4030S"
 		(layer "F.Cu")
 		(uuid "682e2470-0c2b-48d9-9bd1-c80d14b2b886")
-		(at 88.515 95.155)
+		(at 146 75.2)
 		(descr "Inductor, Sunlord, SWPA4030S, 4.0x4.0x3.0mm, (https://www.sunlordinc.com/UploadFiles/PDF_Cat/20120704094224784.pdf)")
 		(tags "swpa")
 		(property "Reference" "L3"
@@ -9456,11 +9456,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "68aa0731-181a-4a44-8f08-9be67392f544")
-		(at 69.655 102.935)
+		(at 177.4 100 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C23"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "1ae8ddc3-8ae7-4f41-854c-5286f9b55aff")
 			(effects
@@ -9471,7 +9471,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "5973b25a-102e-4e93-973f-3c4679411d93")
 			(effects
@@ -9482,7 +9482,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fc2728df-947d-4057-9b78-12ddb884cb23")
@@ -9493,7 +9493,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "06c20745-2b32-47f6-a6d8-3d73b42e8ad2")
@@ -9504,7 +9504,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "2b0a2f2e-f618-455b-95df-3e8d57132d99")
@@ -9570,7 +9570,7 @@
 			(uuid "b8e744c9-19ab-40a3-b4fe-d0557d5e59e3")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "69e1bc3b-3010-49e2-9ef9-9b4086fd6b8d")
 			(effects
@@ -9581,7 +9581,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -9590,7 +9590,7 @@
 			(uuid "b8a37716-ddc7-487b-8692-c039bc2e98bb")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -9614,7 +9614,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "F.Cu")
 		(uuid "6d8af078-c08a-4f32-bad7-8f36abd4d7d6")
-		(at 62.725 55.085)
+		(at 172 83.6)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP1"
@@ -9723,7 +9723,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "6e19b768-71c6-4c39-9889-e1e1a1f5b6ec")
-		(at 75.315 92.61)
+		(at 181 100)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U6"
@@ -10138,11 +10138,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "7ce9d1a9-7745-43c7-b341-d5bac3f2aa93")
-		(at 51.105 24.775)
+		(at 182 92.6 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "9d213f2a-a54c-4ff8-a277-4796c655a057")
 			(effects
@@ -10153,7 +10153,7 @@
 			)
 		)
 		(property "Value" "536k"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "8f11f106-7da2-40ca-a3cb-83f915adfd9f")
 			(effects
@@ -10164,7 +10164,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "920bff12-36c7-48e9-8cee-cd97b751d0e7")
@@ -10175,7 +10175,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0cc3b4f8-d94c-49be-a8b5-d1fa445f10cd")
@@ -10186,7 +10186,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3059c3fe-c0b8-4502-a4fa-13ff53a31726")
@@ -10252,7 +10252,7 @@
 			(uuid "3ac33a39-7b64-49c5-9d7f-c5a2325efaf8")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "5adebe9b-e49f-4f80-929d-388cd09de3ef")
 			(effects
@@ -10263,7 +10263,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -10272,7 +10272,7 @@
 			(uuid "4e22e1b9-39c2-49e6-868a-a4b78eb02288")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -10296,7 +10296,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "81a7ed70-6eef-4df0-a697-239267f4eef3")
-		(at 77.675 107.955)
+		(at 183.2 107)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R24"
@@ -10454,11 +10454,11 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "81ab773e-155b-45ad-80b6-048ed7844c4e")
-		(at 67.765 47.515)
+		(at 169.6 95 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C7"
-			(at 0 -1.85 0)
+			(at 0 -1.85 270)
 			(layer "F.SilkS")
 			(uuid "207bd8f3-3d3d-42f7-8706-1624160a02b7")
 			(effects
@@ -10469,7 +10469,7 @@
 			)
 		)
 		(property "Value" "22u 25V"
-			(at 0 1.85 0)
+			(at 0 1.85 270)
 			(layer "F.Fab")
 			(uuid "5a85d0c3-e49a-426d-a2ac-53c423d60476")
 			(effects
@@ -10480,7 +10480,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d87d47b1-5711-4b08-8c4b-e12e2263644a")
@@ -10491,7 +10491,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "95b8a964-c147-443d-a743-2f47f0c38ece")
@@ -10502,7 +10502,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "2a2ac921-c273-42a4-af40-5a34e429d929")
@@ -10514,7 +10514,7 @@
 			)
 		)
 		(property "LCSC" "C12891"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -10539,16 +10539,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f4ad0912-b59b-45b2-8325-6d5abb469dac")
-		)
-		(fp_line
 			(start -0.711252 0.91)
 			(end 0.711252 0.91)
 			(stroke
@@ -10557,6 +10547,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "8724915c-910a-4e39-8a3e-14e326832a8e")
+		)
+		(fp_line
+			(start -0.711252 -0.91)
+			(end 0.711252 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f4ad0912-b59b-45b2-8325-6d5abb469dac")
 		)
 		(fp_rect
 			(start -2.3 -1.15)
@@ -10581,7 +10581,7 @@
 			(uuid "47bbb402-6975-424b-8d32-b37e1907a4f4")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "cecfb01a-5cc0-42fd-a946-24654c5f58b5")
 			(effects
@@ -10592,7 +10592,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.475 0)
+			(at -1.475 0 270)
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -10601,7 +10601,7 @@
 			(uuid "183132e3-3265-4fc5-89ee-275478c6a635")
 		)
 		(pad "2" smd roundrect
-			(at 1.475 0)
+			(at 1.475 0 270)
 			(size 1.15 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -10625,11 +10625,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "828ea114-5a5b-42f4-8e2c-19f208779b62")
-		(at 69.885 85.285)
+		(at 193.02 131.199999 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C33"
-			(at 0 -1.16 0)
+			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(uuid "0629e3af-3597-4687-a1d6-ce72fd445dd8")
 			(effects
@@ -10640,7 +10640,7 @@
 			)
 		)
 		(property "Value" "NM"
-			(at 0 1.16 0)
+			(at 0 1.16 180)
 			(layer "F.Fab")
 			(uuid "6ca1d4fa-5287-4f24-a7c4-b846631733f8")
 			(effects
@@ -10651,7 +10651,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "03786ac3-06bc-44fd-bbbb-7b68614c9001")
@@ -10662,7 +10662,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f43a5e43-455c-4c06-959f-099db7aecb1d")
@@ -10673,7 +10673,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "86c8bac2-59aa-480e-8938-87622521cdc7")
@@ -10697,16 +10697,6 @@
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.107836 -0.36)
-			(end 0.107836 -0.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "8cf552f6-612e-42e4-beeb-dc712bdb96c2")
-		)
-		(fp_line
 			(start -0.107836 0.36)
 			(end 0.107836 0.36)
 			(stroke
@@ -10715,6 +10705,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "4ea95817-3b80-4f5a-801a-19b13c8380b4")
+		)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8cf552f6-612e-42e4-beeb-dc712bdb96c2")
 		)
 		(fp_rect
 			(start -0.91 -0.46)
@@ -10739,7 +10739,7 @@
 			(uuid "73365ccd-ec70-44cc-bcf6-4e93d5d0ed6f")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "4c2cd524-db8f-4b68-b87c-47730417e763")
 			(effects
@@ -10750,7 +10750,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -10759,7 +10759,7 @@
 			(uuid "f1faee54-9536-4ee9-bf0b-076b14c4b8e6")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11312,11 +11312,11 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "8ccc0638-ae02-41ba-aaf4-4cfce1bab9ac")
-		(at 73.415 52.215)
+		(at 186.9 87.6 -90)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 0 -2.3 0)
+			(at 0 -2.3 270)
 			(layer "F.SilkS")
 			(uuid "e5934d8f-874f-48ee-9621-a343d4592dbb")
 			(effects
@@ -11327,7 +11327,7 @@
 			)
 		)
 		(property "Value" "4.7u 100V"
-			(at 0 2.3 0)
+			(at 0 2.3 270)
 			(layer "F.Fab")
 			(uuid "8a6ad0ce-7066-428e-a4a9-278be1423b4b")
 			(effects
@@ -11338,7 +11338,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5cd7a57a-a10f-49fb-8801-f2b9628afd7d")
@@ -11349,7 +11349,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8c5c028e-6660-4c4d-ad34-18c3f0561e62")
@@ -11360,7 +11360,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "106ae58c-6899-4242-ae09-332ad1506427")
@@ -11372,7 +11372,7 @@
 			)
 		)
 		(property "LCSC" "C2840282"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11397,16 +11397,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.711252 -1.36)
-			(end 0.711252 -1.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "2241f6ef-350d-4724-ac21-1758e94a19ae")
-		)
-		(fp_line
 			(start -0.711252 1.36)
 			(end 0.711252 1.36)
 			(stroke
@@ -11415,6 +11405,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "31999c7e-8e8c-4bf0-bd2a-85960b2fb069")
+		)
+		(fp_line
+			(start -0.711252 -1.36)
+			(end 0.711252 -1.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2241f6ef-350d-4724-ac21-1758e94a19ae")
 		)
 		(fp_rect
 			(start -2.3 -1.6)
@@ -11439,7 +11439,7 @@
 			(uuid "2d8f9c49-5525-42cf-ba2f-61ae46c0953c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "4d19b462-3b17-4226-8fa9-9fb37c53de38")
 			(effects
@@ -11450,7 +11450,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.475 0)
+			(at -1.475 0 270)
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -11459,7 +11459,7 @@
 			(uuid "d1d5c8cf-6fa0-46fa-aee5-0d1f724e829b")
 		)
 		(pad "2" smd roundrect
-			(at 1.475 0)
+			(at 1.475 0 270)
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
@@ -11483,11 +11483,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "8d13b110-33ab-4a3f-b882-61890781ccd3")
-		(at 83.685 103.665)
+		(at 135.4 74.2 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R11"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "df613377-7384-47fb-a845-e0eb63514a47")
 			(effects
@@ -11498,7 +11498,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "3154a666-c0bb-4dad-aca1-b11cf414e374")
 			(effects
@@ -11509,7 +11509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e58f27a8-95f1-4f8d-823e-12949cc27b74")
@@ -11520,7 +11520,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cf86ef7c-91e8-46dd-a8f8-f4a3afe5ac62")
@@ -11531,7 +11531,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d4d94032-6a69-4f07-ab87-a4804b26f0e6")
@@ -11597,7 +11597,7 @@
 			(uuid "e940e5ee-4877-4884-9e4d-201b52704f94")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "7f00d431-9025-418d-80fa-6e6c949942c9")
 			(effects
@@ -11608,7 +11608,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11617,7 +11617,7 @@
 			(uuid "881f81b5-721e-47fd-bf74-56e6069c1326")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11641,11 +11641,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "900987db-6570-4fbd-bed2-b0a366658cf0")
-		(at 77.675 102.935)
+		(at 198.3 135.2 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C36"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "4a9f96c3-fcab-4e81-8bc1-bcd8440479d6")
 			(effects
@@ -11656,7 +11656,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "9da90ab5-df1a-42a2-a325-209bb888feb2")
 			(effects
@@ -11667,7 +11667,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f73bd966-d594-434a-b008-51d969b39cde")
@@ -11678,7 +11678,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dbe6f086-3f7f-48d2-9635-c153d4bd537b")
@@ -11689,7 +11689,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "20a93560-285c-4b5f-837e-19e67dd3d172")
@@ -11755,7 +11755,7 @@
 			(uuid "25252fd1-853d-4194-8ccf-e7f1d8b08bda")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "6bdf8700-9359-447b-8433-80c644b85c8e")
 			(effects
@@ -11766,7 +11766,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11775,7 +11775,7 @@
 			(uuid "e8b58af4-966d-422a-a22b-1a93a7051e09")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11799,7 +11799,7 @@
 	(footprint "Diode_SMD:D_SOD-882"
 		(layer "F.Cu")
 		(uuid "9171766e-0e01-41d9-b15d-9e2fef6a0428")
-		(at 74.11 99.98)
+		(at 193.15 134.6)
 		(descr "SOD-882, DFN1006-2, body 1.0 x 0.6 x 0.48mm, pitch 0.65mm, https://assets.nexperia.com/documents/package-information/SOD882.pdf")
 		(tags "Diode SOD882 DFN1006-2")
 		(property "Reference" "D6"
@@ -12110,11 +12110,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "92fde482-f1c6-4cd8-82f0-295dc3f4dfdc")
-		(at 51.105 29.795)
+		(at 185.4 92.6 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "078cf695-a841-4d1f-a4b2-190aae16f74f")
 			(effects
@@ -12125,7 +12125,7 @@
 			)
 		)
 		(property "Value" "64.9k"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "302ff6e5-5b3a-4737-8839-8df0424d5507")
 			(effects
@@ -12136,7 +12136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a27cfac2-85ca-46f7-8072-08ea14e88f60")
@@ -12147,7 +12147,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a9e1fd3d-1846-4baf-93f3-3dce97c4f973")
@@ -12158,7 +12158,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "04f77b58-8cfb-4bed-8d01-06d7a38be68f")
@@ -12224,7 +12224,7 @@
 			(uuid "d5fef446-76b2-42c3-b2f2-e1eba7e4de13")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "7038b6e8-a0d1-47c6-aad6-b4f43451e778")
 			(effects
@@ -12235,7 +12235,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -12244,7 +12244,7 @@
 			(uuid "43db52ac-acf6-47ff-abfc-e5889120fe2f")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -12268,7 +12268,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "95799372-c074-47bb-8031-a872eba84807")
-		(at 83.685 93.625)
+		(at 140.6 63.4)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R7"
@@ -12426,7 +12426,7 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "961720e7-ace4-4824-9047-b1ff3f4d4dff")
-		(at 81.145 78.655)
+		(at 172 128.199999)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C18"
@@ -12597,7 +12597,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "98b4f6c4-85d3-4df1-be93-0134c50e7fd0")
-		(at 40.555 24.775)
+		(at 109.4 99.95)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R14"
@@ -12755,11 +12755,11 @@
 	(footprint "Fuse:Fuse_2920_7451Metric"
 		(layer "F.Cu")
 		(uuid "9a14bbf8-ef83-4988-87f6-69e70b6c6f8d")
-		(at 58.235 50.055)
+		(at 187 74 -90)
 		(descr "Fuse SMD 2920 (7451 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size from: http://www.megastar.com/products/fusetronic/polyswitch/PDF/smd2920.pdf)")
 		(tags "fuse")
 		(property "Reference" "F1"
-			(at 0 -3.68 0)
+			(at 0 -3.68 270)
 			(layer "F.SilkS")
 			(uuid "f1ead7db-2409-4eff-a63f-f19377a73af5")
 			(effects
@@ -12770,7 +12770,7 @@
 			)
 		)
 		(property "Value" "SMD075L-60V"
-			(at 0 3.68 0)
+			(at 0 3.68 270)
 			(layer "F.Fab")
 			(uuid "cf33844c-c0f7-43dd-9122-4e8a73e2617b")
 			(effects
@@ -12781,7 +12781,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "345c707c-2ca8-42ec-9587-24461a4ffb19")
@@ -12792,7 +12792,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a97afb88-c280-4fdd-9564-2197a91129f5")
@@ -12803,7 +12803,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "82bae2e9-f2a9-41cd-8bb2-bdaaa4326a8c")
@@ -12815,7 +12815,7 @@
 			)
 		)
 		(property "LCSC" "C2833621"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12840,16 +12840,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.203752 -2.67)
-			(end 2.203752 -2.67)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "aafa6666-402f-4bc8-b347-4f51e6b0c371")
-		)
-		(fp_line
 			(start -2.203752 2.67)
 			(end 2.203752 2.67)
 			(stroke
@@ -12858,6 +12848,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "3fd3ae22-12eb-457a-8cf9-44756710c82f")
+		)
+		(fp_line
+			(start -2.203752 -2.67)
+			(end 2.203752 -2.67)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "aafa6666-402f-4bc8-b347-4f51e6b0c371")
 		)
 		(fp_rect
 			(start -4.6 -2.98)
@@ -12882,7 +12882,7 @@
 			(uuid "f42de0ef-bca8-4dd0-b996-97be96930c7c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "db84975c-6fcb-4822-a468-3320f45bf265")
 			(effects
@@ -12893,7 +12893,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -3.3875 0)
+			(at -3.3875 0 270)
 			(size 1.925 5.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.12987)
@@ -12902,7 +12902,7 @@
 			(uuid "38ab2117-c1b6-4262-aa7c-3f6e30aad8d6")
 		)
 		(pad "2" smd roundrect
-			(at 3.3875 0)
+			(at 3.3875 0 270)
 			(size 1.925 5.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.12987)
@@ -12926,7 +12926,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "9cd37af1-4a22-4ce7-9f35-22dbca434119")
-		(at 51.105 32.305)
+		(at 180 83.65)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
@@ -13084,7 +13084,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "9d3e8698-edf1-4007-9104-66c0a1ce494f")
-		(at 51.105 63.875)
+		(at 105.4 85.1)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C21"
@@ -13242,11 +13242,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a478038c-24ef-48de-a7de-2de7dfc03366")
-		(at 69.885 87.255)
+		(at 193.02 128 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C34"
-			(at 0 -1.16 0)
+			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(uuid "8ea9b8df-d90e-4bc3-8b0f-558f975c14d2")
 			(effects
@@ -13257,7 +13257,7 @@
 			)
 		)
 		(property "Value" "NM"
-			(at 0 1.16 0)
+			(at 0 1.16 180)
 			(layer "F.Fab")
 			(uuid "c8e15530-c709-4c9f-9ebe-d3fb79e285bb")
 			(effects
@@ -13268,7 +13268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "65d38fc8-7002-40a4-95f9-d4fdf5d92a83")
@@ -13279,7 +13279,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ad9a3242-6153-4aae-8f87-fb117e8dbae4")
@@ -13290,7 +13290,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "df329071-7fec-40dc-be90-fc410999a0b9")
@@ -13314,16 +13314,6 @@
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.107836 -0.36)
-			(end 0.107836 -0.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "4aeabe81-5207-4075-af95-07c621326a67")
-		)
-		(fp_line
 			(start -0.107836 0.36)
 			(end 0.107836 0.36)
 			(stroke
@@ -13332,6 +13322,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "a5069f21-d1de-44ca-8acb-207f76348a53")
+		)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4aeabe81-5207-4075-af95-07c621326a67")
 		)
 		(fp_rect
 			(start -0.91 -0.46)
@@ -13356,7 +13356,7 @@
 			(uuid "124fb347-523e-4730-886b-44a6e0607d26")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "81420b2a-0697-4dbf-b27a-82149793e52d")
 			(effects
@@ -13367,7 +13367,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -13376,7 +13376,7 @@
 			(uuid "8578a0bf-d009-4f9d-b4ee-5b81ca44b786")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -13400,7 +13400,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "aaae0af3-68a1-4e42-8747-3a98da8d6707")
-		(at 51.105 61.365)
+		(at 172.5 130.9)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C19"
@@ -13558,7 +13558,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ac329288-b0e0-4c49-a012-0e492c3c4f33")
-		(at 83.685 88.605)
+		(at 141.9 71.9)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C13"
@@ -13716,7 +13716,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b1e77c6a-7d2c-403f-9630-24e90d94e33e")
-		(at 40.555 29.795)
+		(at 136 77.6)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R17"
@@ -13874,11 +13874,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b4821dca-c49a-4d4e-9b50-882a1b17dd54")
-		(at 83.685 83.585)
+		(at 135.2 62.6 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C10"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "a1a162bb-48b7-4869-b814-90261ba91c52")
 			(effects
@@ -13889,7 +13889,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "2f30fda0-6397-4171-b84d-61ee9a3f10e2")
 			(effects
@@ -13900,7 +13900,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9e3dad55-aac8-4bc6-856b-a4bd68d68fc5")
@@ -13911,7 +13911,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e6c2a4cf-c1e5-4032-8a79-84c53e5115ad")
@@ -13922,7 +13922,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f5497216-1308-4976-a7d0-a1ee0977abe5")
@@ -13988,7 +13988,7 @@
 			(uuid "b6d4f3ce-4180-44e2-b5c8-1d00fd1fd388")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "0057a6d8-0681-4663-b160-29d747cec6fd")
 			(effects
@@ -13999,7 +13999,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -14008,7 +14008,7 @@
 			(uuid "b3e9b8ed-97ef-4d8a-a85a-0e08e7b67935")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -14032,7 +14032,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b49cee3c-d8e5-4f17-bcb8-17a78797ef17")
-		(at 51.105 66.385)
+		(at 172 105)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C22"
@@ -14190,7 +14190,7 @@
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
 		(uuid "ba9e02b3-b1ad-41ae-9d3f-7cad3beb1550")
-		(at 70.62 94.635)
+		(at 185 104)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D5"
@@ -14496,7 +14496,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "bbf70f10-f9f8-4752-b95a-240870e7e40d")
-		(at 40.595 50.665)
+		(at 137 82.4)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D3"
@@ -14731,11 +14731,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "bc773b19-4dc5-40c1-b7e2-83613029e2d2")
-		(at 73.665 102.935)
+		(at 177 122.4 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C27"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "cee2462b-4ffd-4f03-b3e1-da4e2ab906b3")
 			(effects
@@ -14746,7 +14746,7 @@
 			)
 		)
 		(property "Value" "33p"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "578adfb6-b4bf-403e-b36a-5d2c658976d4")
 			(effects
@@ -14757,7 +14757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "52b87f3f-aa9b-4ee7-b9a0-808a0dabe2b5")
@@ -14768,7 +14768,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "278fd219-7d98-4d4f-9efc-c7ceb38c55f0")
@@ -14779,7 +14779,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8aaba74e-f39e-404a-81e3-17be82835c56")
@@ -14845,7 +14845,7 @@
 			(uuid "56a99e72-3ff9-4b3b-8738-890a074487c7")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "1b78791d-1e0b-46e3-8823-e499edc199ac")
 			(effects
@@ -14856,7 +14856,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -14865,7 +14865,7 @@
 			(uuid "48f6bcde-43ed-4d5a-914a-f7e2be4c8cee")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -14889,7 +14889,7 @@
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
 		(uuid "bcb69749-d70b-4972-8be1-a08d99b18ad6")
-		(at 70.62 91.685)
+		(at 180.5 104)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D4"
@@ -15195,7 +15195,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "bd857f4b-3d16-4c68-b356-5d87408c5545")
-		(at 51.105 22.265)
+		(at 179.6 91.6)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C6"
@@ -15353,7 +15353,7 @@
 	(footprint "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
 		(layer "F.Cu")
 		(uuid "bdbb6bc3-67ca-4626-bffb-d8759ed507e8")
-		(at 42.825 46.045)
+		(at 105.4 69)
 		(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 		(tags "SPST Tactile Switch")
 		(property "Reference" "SW2"
@@ -16289,7 +16289,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c0027eaf-d7a0-442c-b143-0933d4bd080f")
-		(at 40.555 22.265)
+		(at 109.4 97.42)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R13"
@@ -16447,7 +16447,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "c127436a-98de-4738-b46e-57cd906ea653")
-		(at 80.895 74.76)
+		(at 172 101.5)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U5"
@@ -16847,11 +16847,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c3e1829e-e97f-4a18-a3a8-07bea219c1ac")
-		(at 69.655 107.955)
+		(at 186.4 100 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C25"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "ec9c1568-95d5-4fb4-bec9-3d36c8e66e12")
 			(effects
@@ -16862,7 +16862,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "e514384c-30df-4447-958d-b7d644c2ad2b")
 			(effects
@@ -16873,7 +16873,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d4ea8e92-cc47-44fc-8471-f55b09c00a73")
@@ -16884,7 +16884,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a91b1a9e-2ae0-4350-962f-11b73b1afc9d")
@@ -16895,7 +16895,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f93d39b3-4a8a-4066-ba88-7c61648a9618")
@@ -16961,7 +16961,7 @@
 			(uuid "ddbf5358-a878-47c3-a678-ec5f799fe46a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "405ddbd3-8766-4436-a52c-94bcfc6aa445")
 			(effects
@@ -16972,7 +16972,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -16981,7 +16981,7 @@
 			(uuid "ddc9e6d3-e541-4399-be83-6bdbdd24ca83")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17005,7 +17005,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c4e75c45-f168-4627-8bd5-ebb4917ff0c0")
-		(at 40.555 32.305)
+		(at 137.45 68.4)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R18"
@@ -17163,7 +17163,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c7660bf0-a8c2-4175-a48c-188095b1d7b7")
-		(at 40.555 34.815)
+		(at 141 82.4)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R19"
@@ -17321,7 +17321,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c7b8c3b4-65a5-43bd-9723-be25b0c5a7fd")
-		(at 40.555 27.285)
+		(at 109.4 105.03)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R15"
@@ -17479,7 +17479,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "d7529f41-713d-4a0e-ad40-dd7ebe4f92c9")
-		(at 83.685 91.115)
+		(at 141 78)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C14"
@@ -17637,11 +17637,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "da630e4e-2846-4737-bf15-72b993ab01e2")
-		(at 83.685 101.155)
+		(at 137.4 74.2 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R10"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "6c941d33-a68a-49e0-b8cb-49c27f850fed")
 			(effects
@@ -17652,7 +17652,7 @@
 			)
 		)
 		(property "Value" "33.2k"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "85764572-cf58-46a8-b135-371fd45a2c1c")
 			(effects
@@ -17663,7 +17663,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4d7fb496-d8ae-4b21-b8c0-220d028ec3b0")
@@ -17674,7 +17674,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1a88867d-9864-419b-b754-136a559d7e76")
@@ -17685,7 +17685,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e3316e29-1eb8-44f5-932d-72d3b4937512")
@@ -17751,7 +17751,7 @@
 			(uuid "520e518f-957a-4985-8c4a-c609053f1f01")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "6b3aa7f2-0961-4178-b84e-f8f7bda945ab")
 			(effects
@@ -17762,7 +17762,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17771,7 +17771,7 @@
 			(uuid "0314d158-c84e-4fbf-b937-e363a0da1155")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -17795,11 +17795,11 @@
 	(footprint "picocell:L_Fangcheng_FCH0650"
 		(layer "F.Cu")
 		(uuid "dbd2f30c-60b9-4c0a-a6a2-f50717b4cba3")
-		(at 58.135 42.375)
+		(at 173 88.5 180)
 		(descr "Inductor, Fangcheng FCH0650 molded, 7.5x6.8x5.0mm max, layout recommendation from the FCH0650 series datasheet (pads 2.0x3.5, 8.5 outer span), LCSC C20415538")
 		(tags "inductor molded shielded FCH0650")
 		(property "Reference" "L2"
-			(at 0 -4.6 0)
+			(at 0 -4.6 180)
 			(layer "F.SilkS")
 			(uuid "0e8cb0d0-3de2-4603-a0ff-fbf173b28622")
 			(effects
@@ -17810,7 +17810,7 @@
 			)
 		)
 		(property "Value" "15u"
-			(at 0 4.6 0)
+			(at 0 4.6 180)
 			(layer "F.Fab")
 			(uuid "f73a1e3a-e129-440f-a28b-8515ad34fa25")
 			(effects
@@ -17821,7 +17821,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ceb08bdb-7963-43f4-87fa-1dd910962bf1")
@@ -17833,7 +17833,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8dc4f91a-0b70-4334-a2c2-08667c441c9b")
@@ -17845,7 +17845,7 @@
 			)
 		)
 		(property "MPN" "FANGCHENG FCH0650-150M"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -17858,7 +17858,7 @@
 			)
 		)
 		(property "LCSC" "C20415538"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -17883,16 +17883,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.86 -3.51)
-			(end 3.86 -3.51)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "608b6cd5-d333-40c0-98db-0b96b5f74886")
-		)
-		(fp_line
 			(start -3.86 3.51)
 			(end 3.86 3.51)
 			(stroke
@@ -17901,6 +17891,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "99a1c6f2-6768-4f0d-a50c-86030da203eb")
+		)
+		(fp_line
+			(start -3.86 -3.51)
+			(end 3.86 -3.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "608b6cd5-d333-40c0-98db-0b96b5f74886")
 		)
 		(fp_rect
 			(start -4.5 -3.65)
@@ -17925,7 +17925,7 @@
 			(uuid "0b8cd5e6-0fcd-4750-8e26-ea3824606938")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "e48d6b1b-2f6a-4ebb-95ca-c3e6b651aa5d")
 			(effects
@@ -17936,7 +17936,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -3.25 0)
+			(at -3.25 0 180)
 			(size 2 3.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U1-SW)")
@@ -17945,7 +17945,7 @@
 			(uuid "97d69204-4cb0-4aed-ac67-c4b2d07dd099")
 		)
 		(pad "2" smd rect
-			(at 3.25 0)
+			(at 3.25 0 180)
 			(size 2 3.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "5V_BUCK")
@@ -18065,11 +18065,11 @@
 	(footprint "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D"
 		(layer "F.Cu")
 		(uuid "de57353e-5c49-454c-89de-f4f0fed1d288")
-		(at 73.385 75.285)
+		(at 171.2 122.5 90)
 		(descr "Tantalum Capacitor SMD Kemet-D (7343-31 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)")
 		(tags "capacitor tantalum")
 		(property "Reference" "C20"
-			(at 0 -3.1 0)
+			(at 0 -3.1 90)
 			(layer "F.SilkS")
 			(uuid "cf2d741d-dc84-45c7-94ab-8ff167d972e5")
 			(effects
@@ -18080,7 +18080,7 @@
 			)
 		)
 		(property "Value" "polymer"
-			(at 0 3.1 0)
+			(at 0 3.1 90)
 			(layer "F.Fab")
 			(uuid "fd6b57b8-ac8c-45bb-95e4-2a32f59d1f07")
 			(effects
@@ -18091,7 +18091,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "930690ab-31e5-4ab4-9088-6ae3eebd3b44")
@@ -18102,7 +18102,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "148d52e3-498a-47fc-b1d0-28914ef1960b")
@@ -18113,7 +18113,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "53c0371c-453d-4831-b675-ad445584c3b5")
@@ -18137,6 +18137,16 @@
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start 3.65 -2.26)
+			(end -4.415 -2.26)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a0c39e03-5f46-4910-a0aa-ab4032eaff67")
+		)
+		(fp_line
 			(start -4.415 -2.26)
 			(end -4.415 2.26)
 			(stroke
@@ -18156,16 +18166,6 @@
 			(layer "F.SilkS")
 			(uuid "b5e5e4fb-48c8-431b-aec6-bcbef88be77d")
 		)
-		(fp_line
-			(start 3.65 -2.26)
-			(end -4.415 -2.26)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a0c39e03-5f46-4910-a0aa-ab4032eaff67")
-		)
 		(fp_rect
 			(start -4.41 -2.4)
 			(end 4.41 2.4)
@@ -18178,24 +18178,14 @@
 			(uuid "dad687ba-088f-4359-8375-9a6f27dcbd2d")
 		)
 		(fp_line
-			(start -3.65 -1.15)
-			(end -3.65 2.15)
+			(start 3.65 -2.15)
+			(end -2.65 -2.15)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "b13b6d3b-86cf-4e2f-b288-d604f9c9a7cb")
-		)
-		(fp_line
-			(start -3.65 2.15)
-			(end 3.65 2.15)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "e64db46c-5d1d-4e63-98c1-3a9da1883351")
+			(uuid "12b770ff-3223-47b8-a6e9-579f787fe654")
 		)
 		(fp_line
 			(start -2.65 -2.15)
@@ -18208,14 +18198,14 @@
 			(uuid "a1098644-2262-48bf-9d1d-c1f45b9fb672")
 		)
 		(fp_line
-			(start 3.65 -2.15)
-			(end -2.65 -2.15)
+			(start -3.65 -1.15)
+			(end -3.65 2.15)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "12b770ff-3223-47b8-a6e9-579f787fe654")
+			(uuid "b13b6d3b-86cf-4e2f-b288-d604f9c9a7cb")
 		)
 		(fp_line
 			(start 3.65 2.15)
@@ -18227,8 +18217,18 @@
 			(layer "F.Fab")
 			(uuid "50f25f38-038d-48af-97dc-81ae979e50f0")
 		)
+		(fp_line
+			(start -3.65 2.15)
+			(end 3.65 2.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e64db46c-5d1d-4e63-98c1-3a9da1883351")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "efdf4065-a99c-4419-96c0-c189fdfc1dd5")
 			(effects
@@ -18239,7 +18239,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -3.12 0)
+			(at -3.12 0 90)
 			(size 2.07 2.59)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.120773)
@@ -18248,7 +18248,7 @@
 			(uuid "5754a4f7-f558-476f-9410-18bd18a9d0e8")
 		)
 		(pad "2" smd roundrect
-			(at 3.12 0)
+			(at 3.12 0 90)
 			(size 2.07 2.59)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.120773)
@@ -18272,7 +18272,7 @@
 	(footprint "picocell:C_Eaton_PHVL-3R9H_Horizontal"
 		(layer "F.Cu")
 		(uuid "e1efb93d-627e-4d05-9aa2-fb0effd9b794")
-		(at 52.875 84.155)
+		(at 151.8 58.8)
 		(descr "Supercapacitor pack, Eaton PHVL-3R9Hxxx-R horizontal (A 9.0, B 17.3, C 14.5 max, P 11.8, F 2.0, lead 0.5 mm; outline for the 0.47 F PHVL-3R9H474-R, the 1.5 F and 3.0 F parts have the same leads but a longer body), body lies flat on the board behind the lead row, from Eaton ELX1022 (Feb 2021). Pad 1 = positive (longer lead)")
 		(tags "supercapacitor EDLC Eaton PHVL horizontal")
 		(property "Reference" "C28"
@@ -18475,7 +18475,7 @@
 	(footprint "Capacitor_SMD:CP_Elec_8x10"
 		(layer "F.Cu")
 		(uuid "ee02ac90-1432-4e72-8369-2ac43b74b10f")
-		(at 59.17 23.425)
+		(at 194.5 102)
 		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 8.0x10mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C2"
@@ -18948,7 +18948,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f1d9e4a6-0b0f-41d2-a41c-f5b3bcdb168f")
-		(at 83.685 98.645)
+		(at 141 80)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R9"
@@ -19106,7 +19106,7 @@
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "f36d08a1-eca5-4407-aa4e-3e106fceb21c")
-		(at 64.185 75.72)
+		(at 105.4 80.5)
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U4"
@@ -19501,11 +19501,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f4889cf2-6fb3-4d2b-afef-050486059dfc")
-		(at 69.885 83.315)
+		(at 193.5 132.8 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C32"
-			(at 0 -1.16 0)
+			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(uuid "1c062cd1-db32-4a87-8c7d-64a27db6aafe")
 			(effects
@@ -19516,7 +19516,7 @@
 			)
 		)
 		(property "Value" "100p"
-			(at 0 1.16 0)
+			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "342eb385-1ac6-4900-8d63-5a813892765f")
 			(effects
@@ -19527,7 +19527,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b57fadd1-14e4-4930-8a3a-506aa96a5a82")
@@ -19538,7 +19538,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f220875f-5589-4823-bc02-793137f17ebc")
@@ -19549,7 +19549,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4ceaf636-cb25-4b23-8538-705e63a54061")
@@ -19573,16 +19573,6 @@
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.107836 -0.36)
-			(end 0.107836 -0.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "8fb340be-8e06-4edd-a5a8-d6dc634c3db3")
-		)
-		(fp_line
 			(start -0.107836 0.36)
 			(end 0.107836 0.36)
 			(stroke
@@ -19591,6 +19581,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "1e620a0e-dd24-4b9e-b12d-90da239707e9")
+		)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8fb340be-8e06-4edd-a5a8-d6dc634c3db3")
 		)
 		(fp_rect
 			(start -0.91 -0.46)
@@ -19615,7 +19615,7 @@
 			(uuid "aca54820-1eb6-4863-8cbb-9f9db190b09d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "32ce164b-fe0d-42f3-950a-55a7bc9537cc")
 			(effects
@@ -19626,7 +19626,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -19635,7 +19635,7 @@
 			(uuid "803bd465-de14-4860-85b1-2a648927a0ad")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 270)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20171,7 +20171,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f6a4b4c8-b045-46fc-bd4d-f7161a972df7")
-		(at 77.675 105.445)
+		(at 179.9 107)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R23"
@@ -20329,7 +20329,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f7edc783-eb2b-404f-a3b0-19be39f5c1a2")
-		(at 83.685 96.135)
+		(at 140.6 65.4)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R8"
@@ -20487,11 +20487,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f9065f24-b363-44fe-9c22-c76da2e43d90")
-		(at 69.885 89.225)
+		(at 196.8 135.2 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C35"
-			(at 0 -1.16 0)
+			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(uuid "b27397da-7083-4175-aca1-eae0940fd45b")
 			(effects
@@ -20502,7 +20502,7 @@
 			)
 		)
 		(property "Value" "100p"
-			(at 0 1.16 0)
+			(at 0 1.16 90)
 			(layer "F.Fab")
 			(uuid "51456410-6094-4b94-803c-1111895e79a4")
 			(effects
@@ -20513,7 +20513,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4f60e3f4-a2d2-4c46-a792-19b6d01f05f6")
@@ -20524,7 +20524,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a6dbeb81-1a0c-4b91-b267-b00b277dff73")
@@ -20535,7 +20535,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "316a7dd1-9d57-4c97-a188-4c1a3d81c332")
@@ -20601,7 +20601,7 @@
 			(uuid "ef873456-1ada-434b-a091-fd93668fcb08")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "df1ac517-b572-4bd1-ab5e-63ef43734843")
 			(effects
@@ -20612,7 +20612,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20621,7 +20621,7 @@
 			(uuid "2233f6f4-7d9b-48a9-b25c-b728e6266b2b")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20645,11 +20645,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "fdcf2cee-030d-4d03-ba36-bc11ad4f7581")
-		(at 69.655 110.465)
+		(at 175.3 122.4 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C26"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "3c4c0847-c155-4dd2-bdd1-2d06bb5d9edc")
 			(effects
@@ -20660,7 +20660,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "3155c73c-8636-4e91-bfdc-ede19060a906")
 			(effects
@@ -20671,7 +20671,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e4177ed7-a125-4f4c-88e8-0bcc6144240b")
@@ -20682,7 +20682,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2b64eb3b-bdd3-4a6a-83df-b32c4aee222c")
@@ -20693,7 +20693,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1b81ad34-8d3a-4fb6-b7d7-72192d355530")
@@ -20759,7 +20759,7 @@
 			(uuid "c124ce5d-2999-4294-8b8c-eb754704e5ac")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "d6c12b07-978b-4e6a-8efd-bcb227ad95dc")
 			(effects
@@ -20770,7 +20770,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20779,7 +20779,7 @@
 			(uuid "e455a663-7360-4d39-829d-5a6e6f038cc2")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20803,11 +20803,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ffc2cdee-6a57-4e69-986f-78430835402c")
-		(at 83.685 86.095)
+		(at 135.1 69 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C12"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "69660978-0bff-4254-9d17-c7001cc4c566")
 			(effects
@@ -20818,7 +20818,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "29445bf7-6110-48cb-9a01-baa5624b4e50")
 			(effects
@@ -20829,7 +20829,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0788e989-6663-420b-892a-fb1a01b7e978")
@@ -20840,7 +20840,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c8b9d6e4-20cb-4478-9917-e29d6cdd4da0")
@@ -20851,7 +20851,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d7507f73-7f7d-4c51-8986-2da1f961561a")
@@ -20917,7 +20917,7 @@
 			(uuid "afcbe8d0-944f-4a1b-9cf1-e2cdfd835e2b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "9e89f068-0d7d-402b-8228-727351749c42")
 			(effects
@@ -20928,7 +20928,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.775 0)
+			(at -0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20937,7 +20937,7 @@
 			(uuid "4e18dfe8-3ad6-4361-8c2b-dc2e0c3db407")
 		)
 		(pad "2" smd roundrect
-			(at 0.775 0)
+			(at 0.775 0 90)
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -21088,6 +21088,26 @@
 		(fill no)
 		(layer "Dwgs.User")
 		(uuid "02de43cf-97ed-4c9a-ade7-53c61ab12868")
+	)
+	(gr_line
+		(start 177 132)
+		(end 177 143.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "ed1b0fd8-b113-4a07-b029-c1b5fe7a0662")
+	)
+	(gr_line
+		(start 177 132)
+		(end 201.3 132)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "78826238-7765-49bd-a374-7ed109c97389")
 	)
 	(gr_circle
 		(center 193.7 73.3)
@@ -21264,6 +21284,18 @@
 		(at 100.2 121 0)
 		(layer "Dwgs.User")
 		(uuid "5466f481-685e-46f2-83a1-4c34d2600e33")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "SMA bulkheads\n+ U.FL pigtails,\nlow parts only"
+		(at 177.4 138.6 0)
+		(layer "Dwgs.User")
+		(uuid "f5695b77-3fbe-4988-bf0e-fd602fa1cb9b")
 		(effects
 			(font
 				(size 0.8 0.8)
