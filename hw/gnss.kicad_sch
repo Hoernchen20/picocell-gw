@@ -6050,6 +6050,17 @@
 			)
 		)
 	)
+	(label "3V3_GNSS"
+		(at 71.12 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e2a4f94-17c1-4781-8800-87679520183b")
+	)
 	(label "GNSS_RF_IN"
 		(at 175.26 104.14 0)
 		(fields_autoplaced yes)
