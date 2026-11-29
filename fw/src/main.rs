@@ -6,12 +6,14 @@
 //! DownlinkFrames scheduled in the JIT queue on the SX1302 counter and acknowledged;
 //! downlinks are logged at their start, not yet sent.
 //! Log output, console commands and provisioning on the USB-C port (CDC-ACM); the
-//! config lives encrypted in flash, and without one the gateway stays offline.
+//! config lives encrypted in flash, and without one the gateway stays offline, as it
+//! does when the provisioning button (GP22) asks for it.
 
 #![no_std]
 #![no_main]
 
 mod boot;
+mod button;
 mod ca_update;
 mod clock;
 mod config;
@@ -167,10 +169,15 @@ async fn main(spawner: Spawner) {
         IdSource::ChipId => warn!("no SX1302 EUI, gateway id falls back to the chip ID"),
     }
 
+    // Provisioning button SW1 (active low, pull-up on the board too).
+    let button = Input::new(p.PIN_22, Pull::Up);
+    let forced = button::check_at_start(&button).await;
+
     let usb = Driver::new(p.USB, Irqs);
-    if !config::provisioned() || boot::refuse_online().is_some() {
-        // Offline until configured on the console (sketch.md section 5.4), and a
-        // production build on a board that is not locked for good.
+    if !config::provisioned() || forced || boot::refuse_online().is_some() {
+        // Offline until configured on the console (sketch.md section 5.4), when the
+        // provisioning button asks for it, and a production build on a board that is
+        // not locked for good.
         spawner.spawn(console::console_task(usb, console::Context { stack: None, ids }).unwrap());
         spawner.spawn(led::led_task(led, None).unwrap());
         return;
@@ -223,6 +230,7 @@ async fn main(spawner: Spawner) {
     spawner.spawn(led::led_task(led, Some(stack)).unwrap());
     spawner.spawn(console::console_task(usb, console::Context { stack: Some(stack), ids }).unwrap());
     spawner.spawn(sntp::sntp_task(stack).unwrap());
+    spawner.spawn(button::button_task(button).unwrap());
 
     static BUFFERS: StaticCell<Buffers> = StaticCell::new();
     let bufs = BUFFERS.init(Buffers::new());

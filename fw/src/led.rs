@@ -3,7 +3,7 @@
 //! | Pattern | State |
 //! |---|---|
 //! | on | booting (from reset until the task starts, a few seconds) |
-//! | 2 Hz blink | offline: provisioning mode, or a production build refusing to go online |
+//! | 2 Hz blink | offline: provisioning mode (no config, or the button), or a production build refusing to go online |
 //! | 1 blink every 2 s | no Ethernet link |
 //! | 2 blinks every 2 s | no broker: no address, no time, or MQTT not connected |
 //! | 3 blinks every 2 s | online, but the concentrator is not running |

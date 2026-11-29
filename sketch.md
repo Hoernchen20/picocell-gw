@@ -637,7 +637,9 @@ Keep a DNP footprint on the PCB.
 
 ### 5.2 Username / password change
 
-- Locally via USB console (optionally PIN / button).
+- Locally via USB console (console password, 5.5). The provisioning button (GP22)
+  forces provisioning mode with the stored config kept: held at start, or 3 s while
+  online (restart); it does not unlock the console. See fw/README.md.
 - Remotely via a command topic (only ChirpStack/admin may publish to `command/`).
 - Two-phase: store new alongside old → reconnect with new → commit on success,
   fall back on failure.

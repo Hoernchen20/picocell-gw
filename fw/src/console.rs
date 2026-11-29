@@ -41,7 +41,7 @@ use wire::time::Utc;
 
 use crate::config::Settings;
 use crate::ids::{IdSource, Ids};
-use crate::{boot, clock, config, config_key, downlink, login, mqtt, radio};
+use crate::{boot, button, clock, config, config_key, downlink, login, mqtt, radio};
 
 type Usb = Driver<'static, USB>;
 
@@ -348,6 +348,9 @@ async fn session(
         o.write(b"console locked: \"login\" first, \"help\" lists the commands\r\n").await?;
     } else if !config::provisioned() {
         o.write(b"provisioning mode: \"show\" lists the keys, \"set\" them, then \"commit\"\r\n").await?;
+    } else if button::forced() {
+        o.write(b"provisioning mode (button): stored config kept, offline; \"commit\" or \"reboot\" goes online\r\n")
+            .await?;
     } else if let Some(why) = boot::refuse_online() {
         out!(o, "offline: production build on a board that is not locked ({why})\r\n")?;
     }
@@ -761,6 +764,7 @@ async fn status(o: &mut Out<'_>, ctx: &Context, pending: &Settings) -> Result<()
     out!(o, "gateway id {} ({source})\r\n", ctx.ids.gateway_id)?;
     out!(o, "radio      {}\r\n", radio::status().state)?;
     match cfg.missing() {
+        None if button::forced() => o.write(b"config     stored, provisioning mode (button), offline").await?,
         None => o.write(b"config     stored").await?,
         Some(k) => out!(o, "config     provisioning mode ({k} not set)")?,
     }

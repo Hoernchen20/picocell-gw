@@ -2599,6 +2599,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 251.46 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ee127a05-9d17-58da-a5bc-bbcf89587432")
 		)
@@ -2729,6 +2738,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 162.56 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 162.56 133.35 0)
 			(effects
 				(font
@@ -2909,6 +2927,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 134.62 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6bf31bfb-f233-57d0-ab97-def4135ffd30")
 		)
@@ -2970,6 +2997,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 129.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 129.54 107.95 0)
 			(effects
 				(font
@@ -3204,6 +3240,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 180.34 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 180.34 158.75 0)
 			(effects
 				(font
