@@ -2769,7 +2769,7 @@
 				)
 			)
 		)
-		(property "Value" "ATECC608B-SSHDA"
+		(property "Value" "ATECC608B-SSHDA-T"
 			(at 116.84 152.4 0)
 			(effects
 				(font
@@ -2805,6 +2805,15 @@
 			)
 		)
 		(property "LCSC" "C1518769"
+			(at 106.68 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "Microchip ATECC608B-SSHDA-T"
 			(at 106.68 146.05 0)
 			(effects
 				(font
@@ -3099,6 +3108,24 @@
 			)
 		)
 		(property "Description" "Single Schmitt Buffer Gate, Low-Voltage CMOS"
+			(at 154.94 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7836"
+			(at 154.94 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TI SN74LVC1G17DBVR"
 			(at 154.94 167.64 0)
 			(effects
 				(font

@@ -332,7 +332,7 @@ placed, so they need a footprint but no stock.
 | 5 V → 3.3 V buck | TI TPS563201DDCR | C116592 | ext | 112k | |
 | 2.2 µH inductor | Sunlord SWPA4030S2R2MT | C36409 | ext | 37k | |
 | Power mux | TI TPS2116DRLR (SOT-583) | C3235557 | ext | 20k | VIN1 buck 5 V, VIN2 VBUS; replaces the SS34 |
-| PPS buffer (DNP) | TI SN74LVC1G17DBVR (SOT-23-5) | to check | — | — | I_off, powered from the WM1302 rail |
+| PPS buffer (DNP) | TI SN74LVC1G17DBVR (SOT-23-5) | C7836 | ext | — | I_off, powered from the WM1302 rail |
 | Status LED | Hubei KENTO KT-0603R (red 0603) | C2286 | basic | — | Vf 1.8–2.4 V; R19 = 470 Ω → ~2–3 mA from GP28 (1 kΩ gave ~1.3 mA, dim behind a light pipe) |
 | Buttons | XKB TS-1187A-B-A-B (5.1 × 5.1 SMD) | C318884 | basic | 1.2M | 2× (provisioning, reset); matches the stock XKB TS-1187A footprint |
 | mPCIe socket | XUNPU PCIE-52P52H (5.2 mm) | C266899 | ext | 12k | SOFNG C444927 as second source |
@@ -999,8 +999,8 @@ Done items are described in `fw/README.md` and the commit history.
 
 ### 9.2 Hardware and verification
 
-- Look up LCSC numbers: SN74LVC1G17DBVR (only a TECH PUBLIC clone C19829662 found; DNP, so not urgent),
-  and the basic-library passives (most resistors/small caps have no LCSC field yet).
+- Look up LCSC numbers for the basic-library passives (most resistors/small caps have no
+  LCSC field yet).
 - Schematic (hw/, KiCad 8) started: all blocks drawn, ERC clean. Footprints done:
   SM8S33A and FCH0650 in the project library `hw/lib/picocell.pretty` (from the
   Vishay / Fangcheng land patterns), mPCIe socket uses the project

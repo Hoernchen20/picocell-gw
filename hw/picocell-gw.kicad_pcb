@@ -3859,7 +3859,7 @@
 				)
 			)
 		)
-		(property "Value" "68n"
+		(property "Value" "68nH"
 			(at 0 1.17 180)
 			(layer "F.Fab")
 			(uuid "ca3291af-8448-4665-9dfc-4ae7fc54b301")
@@ -4999,7 +4999,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "4.7uH"
 			(at 0 2.95 270)
 			(layer "F.Fab")
 			(uuid "5efe422a-8415-402a-9d97-559c147e5e1d")
@@ -6104,7 +6104,7 @@
 				)
 			)
 		)
-		(property "MPN" "2x HCTL PM254-1-20-Z-8.5 (C2897383)"
+		(property "MPN" "WIZnet W5500-EVB-Pico2"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8207,7 +8207,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps563200.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps563201.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -8218,7 +8218,7 @@
 				)
 			)
 		)
-		(property "Description" "3A Synchronous Step-Down Voltage Regulator, Adjustable Output Voltage, 4.5-17V Input Voltage, SOT-23-6"
+		(property "Description" "3A Synchronous Step-Down Voltage Regulator, 4.5-17V Input Voltage, 0.76V to 7V Output Voltage, Eco mode, SOT-23-6"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -9180,7 +9180,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2u"
+		(property "Value" "2.2uH"
 			(at 0 2.95 0)
 			(layer "F.Fab")
 			(uuid "360f0e68-a230-4b4c-a9b9-1c7af19e3f51")
@@ -11816,7 +11816,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.nexperia.com/product/PESD5V0F1BL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11852,6 +11852,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Nexperia PESD5V0F1BL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae753007-b748-4672-9993-05981df850f7")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -14906,7 +14917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5199164.html"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14919,7 +14930,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" "Unidirectional TVS/ESD diode, V_RWM 3.3 V, SOD-323"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16498,6 +16509,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C7836"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "710f7c75-d9ad-483d-87b9-91a9a2f1a223")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TI SN74LVC1G17DBVR"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e930e1c5-c73a-4798-b789-10b115a38667")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23* SOT?553* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*")
 		(path "/a5690d8c-3e84-5e9e-912e-1be5a28bb9fc/dc474367-8e9e-53d9-a4a6-565b5fc2fd49")
 		(sheetname "/WM1302 mPCIe socket, I2C, PPS buffer, ATECC608B/")
@@ -17801,7 +17834,7 @@
 				)
 			)
 		)
-		(property "Value" "15u"
+		(property "Value" "15uH"
 			(at 0 4.6 180)
 			(layer "F.Fab")
 			(uuid "f73a1e3a-e129-440f-a28b-8515ad34fa25")
@@ -19112,7 +19145,7 @@
 				)
 			)
 		)
-		(property "Value" "ATECC608B-SSHDA"
+		(property "Value" "ATECC608B-SSHDA-T"
 			(at 0 3.4 0)
 			(layer "F.Fab")
 			(uuid "d8b8580b-5930-43d0-be94-d320cd1dbb80")
@@ -19167,6 +19200,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Microchip ATECC608B-SSHDA-T"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af850bee-a6b9-42c5-b856-fb0bef67ff92")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)

@@ -2264,7 +2264,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "4.7uH"
 			(at 96.52 63.5 90)
 			(effects
 				(font
@@ -3045,7 +3045,7 @@
 				)
 			)
 		)
-		(property "Value" "15u"
+		(property "Value" "15uH"
 			(at 223.52 74.93 90)
 			(effects
 				(font
