@@ -343,7 +343,7 @@ placed, so they need a footprint but no stock.
 | GNSS U.FL (DNP) | BAT WIRELESS BWU.FL-IPEX1 | C5137195 | ext | 595k | |
 | GNSS bias L (DNP) | Murata LQG15HS68NJ02D (68 nH 0402) | C98000 | ext | 15k | |
 | GNSS RF ESD (DNP) | Nexperia PESD5V0F1BL (0.4 pF) | C45961 | ext | 53k | |
-| L76K VCC TVS (DNP) | ElecSuper ESD3V3D3 (SOD-323) | C5199164 | ext | — | V_RWM 3.3 V, V_BR ≥ 4.5 V, 450 W 8/20 µs, I_R ≤ 1 µA |
+| L76K VCC TVS (DNP) | ElecSuper ESD3V3D3 (SOD-323) | C5199164 | ext | — | V_RWM 3.3 V, I_R ≤ 1 µA, 450 W 8/20 µs; V_BR 4.5 V and V_C 15 V (LCSC, no conditions); MCC sheet for the same part: V_BR ≥ 5 V at 1 mA, V_C ≤ 9.3 V at 7 A, 100 pF. Clamps above the L76K 3.6 V abs. max, see section 6 (L76K notes) |
 | ATECC608B (DNP) | ATECC608B-SSHDA-T (SOIC-8) | C1518769 | ext | 921 | |
 | V_BCKP charge diode (DNP) | JSCJ 1N4148WS (SOD-323) | C2128 | basic | 1.5M | silicon instead of BAT54: nA reverse leakage while the LDO output is discharged |
 | V_BCKP supercap (DNP) | Eaton PHVL-3R9H474-R (horizontal pack) | — | — | — | not stocked at JLCPCB; THT, hand-soldered; footprint `picocell:C_Eaton_PHVL-3R9H_Horizontal` (body 17.3 × 14.5 × 9.0 lies flat behind the leads) |
@@ -693,6 +693,13 @@ Keep a DNP footprint on the PCB.
   - VCC 2.7–3.4 V from its own LDO (high PSRR, fast discharge, supply ≥ 100 mA),
     ripple < 100 mV, rise < 40 ms; TVS + 10 µF / 100 nF / 33 pF at the pin. Quectel
     advises against a switching supply, so not from the Pico 3V3 rail.
+  - VCC TVS D4 vs. abs. max (VCC and V_BCKP −0.3…3.6 V, Hardware Design V1.0
+    table 8): any TVS that stays off at 3.4 V clamps several volts higher at amps
+    (ESD3V3D3: ≤ 9.3 V at 7 A), and so does Quectel's reference part ESD5651N.
+    Accepted as is: 3V3_GNSS is internal (LDO output, no connector), and the threat
+    is handling ESD. 8 kV IEC (150 pF, ~1.2 µC) into the 10 µF raises VCC by
+    ~0.12 V, so the capacitors take the charge and D4 only catches the fast edge.
+    No TVS on this rail protects against an LDO failing short to 5 V.
   - V_BCKP must come up at the same time as or before VCC. Without it every start is
     a cold start (~30 s TTFF instead of 2 s). Decision: supercap on V_BCKP, charged
     from the L76K LDO output via diode + 1 kΩ (Quectel reference circuit). The diode
