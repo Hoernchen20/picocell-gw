@@ -155,6 +155,9 @@ const OTA_MARK: u32 = 0x4f54_4131;
 /// In watchdog SCRATCH1 when the watchdog task reset the chip for a stalled core 1
 /// ("CR1S").
 const CORE1_MARK: u32 = 0x4352_3153;
+/// In watchdog SCRATCH1 when a long press of the provisioning button restarted the
+/// chip ("PROV"); see `button`.
+const PROVISION_MARK: u32 = 0x5052_4f56;
 /// Longest core 1 may go without a heartbeat; `lgw_start` takes a few seconds.
 const CORE1_STALL: Duration = Duration::from_secs(30);
 /// An OTA trial that has not reached the broker by then reboots into the old image.
@@ -164,6 +167,8 @@ const WATCHDOG_TIMEOUT: Duration = Duration::from_secs(8);
 
 /// An OTA trial waiting for the broker connection.
 static TRIAL: AtomicBool = AtomicBool::new(false);
+/// This start came from `restart_provisioning`.
+static PROVISION_RESTART: AtomicBool = AtomicBool::new(false);
 
 /// The ROM's `boot_info_t`.
 #[derive(Clone, Copy)]
@@ -243,7 +248,9 @@ fn reset_reason(core1_stalled: bool) -> &'static str {
 pub fn start() {
     let ota = pac::WATCHDOG.scratch0().read() == OTA_MARK;
     pac::WATCHDOG.scratch0().write_value(0);
-    let core1_stalled = pac::WATCHDOG.scratch1().read() == CORE1_MARK;
+    let mark = pac::WATCHDOG.scratch1().read();
+    let core1_stalled = mark == CORE1_MARK;
+    PROVISION_RESTART.store(mark == PROVISION_MARK, Ordering::Relaxed);
     pac::WATCHDOG.scratch1().write_value(0);
     let Some(i) = info() else {
         warn!("boot: no boot info from the ROM");
@@ -294,6 +301,17 @@ fn buy() -> bool {
             false
         }
     }
+}
+
+/// Whether a long press of the provisioning button restarted the chip.
+pub fn provisioning_restart() -> bool {
+    PROVISION_RESTART.load(Ordering::Relaxed)
+}
+
+/// Restarts into provisioning mode (the provisioning button, held while online).
+pub fn restart_provisioning() -> ! {
+    pac::WATCHDOG.scratch1().write_value(PROVISION_MARK);
+    cortex_m::peripheral::SCB::sys_reset()
 }
 
 /// Reboots into a new image in the slot at physical offset `slot_start` as a trial

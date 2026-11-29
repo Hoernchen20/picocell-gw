@@ -214,6 +214,12 @@ show the key source, the page state and the lock. Without a key (production, pag
 empty or damaged) or without a complete config the gateway stays offline in
 provisioning mode and says so on the console.
 
+The provisioning button (SW1 on GP22) forces provisioning mode with the stored config
+kept: hold it while the gateway starts (power-up or the reset button), or for 3 s
+while it is online, which restarts it. The gateway then stays offline with the
+console on USB; `commit` or `reboot` goes back online. The button does not unlock the
+console: with `console.password` set, `login` is still needed.
+
 | Key | Default | |
 |---|---|---|
 | `net.mode` | `static` | `static` or `dhcp` |
@@ -508,7 +514,7 @@ GP28, active high. If several apply, the first one shows; the state is taken eve
 | LED | State |
 |---|---|
 | on | booting, until the network is set up (a few seconds) |
-| 2 Hz blink | offline: provisioning mode, or a production build that does not go online |
+| 2 Hz blink | offline: provisioning mode (no config, or the provisioning button), or a production build that does not go online |
 | 1 blink every 2 s | no Ethernet link |
 | 2 blinks every 2 s | no broker: no address, no time yet, or MQTT not connected |
 | 3 blinks every 2 s | online, but the concentrator is not running (no answer, a HAL call failed) |
