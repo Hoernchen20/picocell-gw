@@ -2806,6 +2806,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C23200"
+			(at 165.1 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9f832d08-7e74-57e1-8b51-c9b9f3f09d6e")
 		)
@@ -2867,6 +2876,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 165.1 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 165.1 77.47 0)
 			(effects
 				(font
@@ -2944,6 +2962,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C14891"
+			(at 175.26 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "604249b9-53ce-51eb-93a1-8e436f3d7a51")
 		)
@@ -3005,6 +3032,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 210.82 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 210.82 68.58 0)
 			(effects
 				(font
@@ -3167,6 +3203,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 241.3 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "886e37d9-de38-5269-b777-ce3d8a77d229")
 		)
@@ -3228,6 +3273,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 241.3 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25962"
 			(at 241.3 83.82 0)
 			(effects
 				(font
@@ -3305,6 +3359,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 248.92 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a72b7892-5f7c-54ed-9536-d391f54162a0")
 		)
@@ -3325,7 +3388,7 @@
 		(at 226.06 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "96e629d5-7ddb-59dd-9601-63cc721eeefb")

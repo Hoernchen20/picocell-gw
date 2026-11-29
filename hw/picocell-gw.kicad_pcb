@@ -4886,6 +4886,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99edfead-98d8-4055-8872-076cb938e612")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a10e585f-699c-559a-b413-8871bf3b7820/ea5ff458-565f-5f2a-be2e-d83588b9993f")
 		(sheetname "/Input protection, 24 V to 5 V/")
@@ -5949,6 +5962,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "418629b7-1658-4164-869c-b0b69cb15477")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25962"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cae051f9-60e8-4f5d-9623-00110d72ee57")
 			(effects
 				(font
 					(size 1 1)
@@ -7093,6 +7119,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4452bbf0-fd10-4a59-a0de-bd238709b2d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a5690d8c-3e84-5e9e-912e-1be5a28bb9fc/9040c097-beef-516a-b232-733702b32ef7")
 		(sheetname "/WM1302 mPCIe socket, I2C, PPS buffer, ATECC608B/")
@@ -7244,6 +7283,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f07a95bb-ca3c-4e5e-9e9a-d8d62cb1e87f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0c01616-c752-4cee-a028-c2e586c02eca")
 			(effects
 				(font
 					(size 1 1)
@@ -7925,6 +7977,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51181a4f-b0f9-49ad-9e9b-4e07cf04390b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a5690d8c-3e84-5e9e-912e-1be5a28bb9fc/945b3507-9828-5d96-9cc9-10b8e41b48d8")
 		(sheetname "/WM1302 mPCIe socket, I2C, PPS buffer, ATECC608B/")
@@ -8076,6 +8141,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ef67152d-6405-4d48-b729-72ac55856ab4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04da5445-0ff4-4fcf-8f74-2c0b18d6f6f0")
 			(effects
 				(font
 					(size 1 1)
@@ -8616,6 +8694,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b9f333d-da49-4c5d-8e2f-5000fbbdaf74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a5690d8c-3e84-5e9e-912e-1be5a28bb9fc/ed5641ad-e81b-57fc-a7ce-2b98d6ce8231")
 		(sheetname "/WM1302 mPCIe socket, I2C, PPS buffer, ATECC608B/")
@@ -8767,6 +8858,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "aceeb19f-1c8b-4117-92d0-45b750beca95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d65257e7-8ae2-4768-bc65-98caa79daf5d")
 			(effects
 				(font
 					(size 1 1)
@@ -9667,6 +9771,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -10182,6 +10287,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3059c3fe-c0b8-4502-a4fa-13ff53a31726")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23200"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51a3c70c-290a-43ef-97cf-16e7510e58d4")
 			(effects
 				(font
 					(size 1 1)
@@ -11534,6 +11652,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "001c678b-a98a-4666-b68d-e4ad8a36f92e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/96558d7a-1e0e-563f-86ce-bfcb7cc03b80/deed7a6e-5cce-5c48-9a1c-2485b6a304e2")
 		(sheetname "/5V_SYS power mux, 3.3 V for the WM1302/")
@@ -12172,6 +12303,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C14891"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d115a804-4f6e-4e59-9452-7a8a0271b586")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a10e585f-699c-559a-b413-8871bf3b7820/eba6226c-97ba-5841-82e8-bf6f825d4acf")
 		(sheetname "/Input protection, 24 V to 5 V/")
@@ -12323,6 +12467,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a01a48bc-e8fd-4d5b-8c5e-417712e13bbe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23003"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "336c7918-b69b-45a5-96f3-adfa18d77e6d")
 			(effects
 				(font
 					(size 1 1)
@@ -12659,6 +12816,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C23140"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14de1b9a-131b-415c-a3f2-b00848d48596")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/366ca128-4e6e-5771-b665-092915de7b07/1a81f2aa-33e3-5a58-9365-d2807f5dd284")
 		(sheetname "/W5500-EVB-Pico2, status LED, buttons/")
@@ -12981,6 +13151,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "025e4ac5-4f04-41ec-a33d-ed0f86447fc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ce09ba2-be46-4003-937e-a20b511c597d")
 			(effects
 				(font
 					(size 1 1)
@@ -13462,6 +13645,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5043ee2-8b5c-4a31-95e2-bfdcdfa642d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a5690d8c-3e84-5e9e-912e-1be5a28bb9fc/0ee3f3a9-983b-540d-8911-c46ad7219f40")
 		(sheetname "/WM1302 mPCIe socket, I2C, PPS buffer, ATECC608B/")
@@ -13613,6 +13809,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6b6565f1-e4b4-403b-8b74-ca4671571b9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8da4a728-7f37-4dfa-a9f7-64049cd6a59c")
 			(effects
 				(font
 					(size 1 1)
@@ -13778,6 +13987,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbfd884f-9ba9-475c-91b6-700c8fcd154a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/366ca128-4e6e-5771-b665-092915de7b07/2350bc3d-bf45-5f25-8dff-c4578e6b9c24")
 		(sheetname "/W5500-EVB-Pico2, status LED, buttons/")
@@ -13929,6 +14151,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f5497216-1308-4976-a7d0-a1ee0977abe5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3efa31c-baa7-4343-a044-e63e697ec68f")
 			(effects
 				(font
 					(size 1 1)
@@ -15257,6 +15492,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "133bd2e6-9b33-4aeb-baf6-03c58b2ab044")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a10e585f-699c-559a-b413-8871bf3b7820/5c1a9676-efd9-50a3-8ab9-077a1d407fbb")
 		(sheetname "/Input protection, 24 V to 5 V/")
@@ -16351,6 +16599,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C23140"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eeb25f59-5368-4237-b9f2-ed541405f9c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/366ca128-4e6e-5771-b665-092915de7b07/474e2329-6dc2-5a99-bde6-b8242336ae21")
 		(sheetname "/W5500-EVB-Pico2, status LED, buttons/")
@@ -17089,6 +17350,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e336b4e-71ba-4d5e-92c1-0fc2ac1885f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/366ca128-4e6e-5771-b665-092915de7b07/f86d5fa2-d46a-541f-bfa7-0a04c7b14389")
 		(sheetname "/W5500-EVB-Pico2, status LED, buttons/")
@@ -17240,6 +17514,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "26c30e6c-84d4-4cb7-b97b-7a9002d924d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9082efe-1cf1-4ec0-8e94-ac92b254aeeb")
 			(effects
 				(font
 					(size 1 1)
@@ -17405,6 +17692,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C23140"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9c3f29b-c99f-4a35-91ad-1d4e4c7b5ceb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/366ca128-4e6e-5771-b665-092915de7b07/3566e942-9cf4-5e80-b97d-ca396be52a9d")
 		(sheetname "/W5500-EVB-Pico2, status LED, buttons/")
@@ -17563,6 +17863,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e6fb658-13da-434a-866b-a1fa035e6e3e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/96558d7a-1e0e-563f-86ce-bfcb7cc03b80/8d2b925b-479e-5c95-8563-227371f2ca41")
 		(sheetname "/5V_SYS power mux, 3.3 V for the WM1302/")
@@ -17714,6 +18027,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e3316e29-1eb8-44f5-932d-72d3b4937512")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23003"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1f8b7bb-ce6e-4344-b806-4ec6eac4220d")
 			(effects
 				(font
 					(size 1 1)
@@ -19025,6 +19351,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "65b44750-5930-4d59-b859-5cf45d040ce7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d041d60c-6407-458d-9fd6-028945f8bc03")
 			(effects
 				(font
 					(size 1 1)
@@ -20424,6 +20763,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afad762d-6ad4-4c7d-9ea8-08ca2473befb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/96558d7a-1e0e-563f-86ce-bfcb7cc03b80/890bb589-95f9-577e-8f9f-711d6c2cf07b")
 		(sheetname "/5V_SYS power mux, 3.3 V for the WM1302/")
@@ -20891,6 +21243,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d7507f73-7f7d-4c51-8986-2da1f961561a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a5cf2c3-271c-46be-8a9d-0375a0ac54a0")
 			(effects
 				(font
 					(size 1 1)
