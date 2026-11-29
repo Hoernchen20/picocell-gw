@@ -1200,7 +1200,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias"
+			(property "Footprint" "picocell:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias_Drill0.3"
 				(at 0 -20.32 0)
 				(effects
 					(font
@@ -1865,7 +1865,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "picocell:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal_EdgeOverhang"
 			(at 30.48 63.5 0)
 			(effects
 				(font
@@ -2264,7 +2264,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "4.7uH"
 			(at 96.52 63.5 90)
 			(effects
 				(font
@@ -2680,7 +2680,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias"
+		(property "Footprint" "picocell:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias_Drill0.3"
 			(at 193.04 93.98 0)
 			(effects
 				(font
@@ -3045,7 +3045,7 @@
 				)
 			)
 		)
-		(property "Value" "15u"
+		(property "Value" "15uH"
 			(at 223.52 74.93 90)
 			(effects
 				(font
@@ -5455,5 +5455,16 @@
 			(justify left bottom)
 		)
 		(uuid "6018f44b-7cba-4a9f-b3ec-b9674e6014a8")
+	)
+	(label "SW_5V"
+		(at 213.36 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "508d228a-415f-4895-b8b3-eaff84b28d94")
 	)
 )

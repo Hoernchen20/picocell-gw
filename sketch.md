@@ -332,24 +332,27 @@ placed, so they need a footprint but no stock.
 | 5 V → 3.3 V buck | TI TPS563201DDCR | C116592 | ext | 112k | |
 | 2.2 µH inductor | Sunlord SWPA4030S2R2MT | C36409 | ext | 37k | |
 | Power mux | TI TPS2116DRLR (SOT-583) | C3235557 | ext | 20k | VIN1 buck 5 V, VIN2 VBUS; replaces the SS34 |
-| PPS buffer (DNP) | TI SN74LVC1G17DBVR (SOT-23-5) | to check | — | — | I_off, powered from the WM1302 rail |
+| PPS buffer (DNP) | TI SN74LVC1G17DBVR (SOT-23-5) | C7836 | ext | — | I_off, powered from the WM1302 rail |
 | Status LED | Hubei KENTO KT-0603R (red 0603) | C2286 | basic | — | Vf 1.8–2.4 V; R19 = 470 Ω → ~2–3 mA from GP28 (1 kΩ gave ~1.3 mA, dim behind a light pipe) |
 | Buttons | XKB TS-1187A-B-A-B (5.1 × 5.1 SMD) | C318884 | basic | 1.2M | 2× (provisioning, reset); matches the stock XKB TS-1187A footprint |
 | mPCIe socket | XUNPU PCIE-52P52H (5.2 mm) | C266899 | ext | 12k | SOFNG C444927 as second source |
 | Module standoff ×2 (H1, H2) | Würth 9774025243R (M2, 2.5 mm SMT) | C22431115 | ext | 2077 | both card corners, ±12.10 mm from the socket centre and 47.94 mm out from the peg line (from the Seeed WM1302 Pi HAT board); socket card centre 3.25 mm → card bottom 2.75 mm (1.0 mm card); 2.5 mm + solder sits just below, the screw pulls the card down |
-| Pico headers | HCTL PM254-1-20-Z-8.5 (1×20 female) | C2897383 | ext | 4.2k | 2×, THT |
+| Pico headers (J4, J5; DNP, hand-soldered) | HCTL PM254-1-20-Z-8.5 (1×20 female) | C2897383 | ext | 4.2k | 2×, THT, soldered into A1's footprint holes |
 | L76K LDO (DNP) | TI TLV75533PDBVR | C404027 | ext | 117k | active discharge, VIN ≤ 5.5 V |
 | GNSS (DNP) | Quectel L76KB-A58 | C2916234 | ext | 2.2k | |
 | GNSS U.FL (DNP) | BAT WIRELESS BWU.FL-IPEX1 | C5137195 | ext | 595k | |
 | GNSS bias L (DNP) | Murata LQG15HS68NJ02D (68 nH 0402) | C98000 | ext | 15k | |
 | GNSS RF ESD (DNP) | Nexperia PESD5V0F1BL (0.4 pF) | C45961 | ext | 53k | |
-| L76K VCC TVS (DNP) | ElecSuper ESD3V3D3 (SOD-323) | C5199164 | ext | — | V_RWM 3.3 V, V_BR ≥ 4.5 V, 450 W 8/20 µs, I_R ≤ 1 µA |
+| L76K VCC TVS (DNP) | ElecSuper ESD3V3D3 (SOD-323) | C5199164 | ext | — | V_RWM 3.3 V, I_R ≤ 1 µA, 450 W 8/20 µs; V_BR 4.5 V and V_C 15 V (LCSC, no conditions); MCC sheet for the same part: V_BR ≥ 5 V at 1 mA, V_C ≤ 9.3 V at 7 A, 100 pF. Clamps above the L76K 3.6 V abs. max, see section 6 (L76K notes) |
 | ATECC608B (DNP) | ATECC608B-SSHDA-T (SOIC-8) | C1518769 | ext | 921 | |
 | V_BCKP charge diode (DNP) | JSCJ 1N4148WS (SOD-323) | C2128 | basic | 1.5M | silicon instead of BAT54: nA reverse leakage while the LDO output is discharged |
 | V_BCKP supercap (DNP) | Eaton PHVL-3R9H474-R (horizontal pack) | — | — | — | not stocked at JLCPCB; THT, hand-soldered; footprint `picocell:C_Eaton_PHVL-3R9H_Horizontal` (body 17.3 × 14.5 × 9.0 lies flat behind the leads) |
 
-Resistors and small caps (0402/0603) from the basic library. THT parts (terminal,
-Pico headers, supercap) either via JLCPCB THT assembly or hand-soldered.
+Resistors and small caps (0402/0603) from the basic library. The terminal goes
+through JLCPCB THT assembly. The Pico headers (J4, J5) and the supercap are
+hand-soldered, and the W5500-EVB-Pico2 (A1) is plugged in; all three are DNP, so
+the "JLCPCB" BOM preset (columns Comment / Designator / Footprint / LCSC Part #)
+and the placement file leave them out. The default BOM keeps them as ordering rows.
 The WM1302 carries its own U.FL for the LoRa antenna; the board needs no LoRa RF
 path.
 
@@ -690,6 +693,13 @@ Keep a DNP footprint on the PCB.
   - VCC 2.7–3.4 V from its own LDO (high PSRR, fast discharge, supply ≥ 100 mA),
     ripple < 100 mV, rise < 40 ms; TVS + 10 µF / 100 nF / 33 pF at the pin. Quectel
     advises against a switching supply, so not from the Pico 3V3 rail.
+  - VCC TVS D4 vs. abs. max (VCC and V_BCKP −0.3…3.6 V, Hardware Design V1.0
+    table 8): any TVS that stays off at 3.4 V clamps several volts higher at amps
+    (ESD3V3D3: ≤ 9.3 V at 7 A), and so does Quectel's reference part ESD5651N.
+    Accepted as is: 3V3_GNSS is internal (LDO output, no connector), and the threat
+    is handling ESD. 8 kV IEC (150 pF, ~1.2 µC) into the 10 µF raises VCC by
+    ~0.12 V, so the capacitors take the charge and D4 only catches the fast edge.
+    No TVS on this rail protects against an LDO failing short to 5 V.
   - V_BCKP must come up at the same time as or before VCC. Without it every start is
     a cold start (~30 s TTFF instead of 2 s). Decision: supercap on V_BCKP, charged
     from the L76K LDO output via diode + 1 kΩ (Quectel reference circuit). The diode
@@ -999,8 +1009,8 @@ Done items are described in `fw/README.md` and the commit history.
 
 ### 9.2 Hardware and verification
 
-- Look up LCSC numbers: SN74LVC1G17DBVR (only a TECH PUBLIC clone C19829662 found; DNP, so not urgent),
-  and the basic-library passives (most resistors/small caps have no LCSC field yet).
+- Look up LCSC numbers for the basic-library passives (most resistors/small caps have no
+  LCSC field yet).
 - Schematic (hw/, KiCad 8) started: all blocks drawn, ERC clean. Footprints done:
   SM8S33A and FCH0650 in the project library `hw/lib/picocell.pretty` (from the
   Vishay / Fangcheng land patterns), mPCIe socket uses the project
@@ -1037,10 +1047,15 @@ Done items are described in `fw/README.md` and the commit history.
   have their RF / magnetics on the modules.
 - Net classes (`picocell-gw.kicad_pro`, assigned by name pattern; the nets have
   labels now): Default 0.2/0.2 mm, via 0.6/0.3; Power 0.8 mm (5V_SYS, 5V_BUCK,
-  VBUS, 3V3_WM, VIN_FILT, VIN_BUCK); Surge 2.0 mm, 0.5 mm clearance (VIN_TERM,
-  VIN_PROT: terminal → PTC → TVS, 250 A surge pulse); RF 0.36 mm, 0.2 mm
-  (GNSS_ANT, GNSS_RF_M, GNSS_RF_IN). Pour the surge path, the TVS/terminal GND and
-  the buck switch nodes as copper areas by hand; the class widths are minimums.
+  VBUS, 3V3_WM, VIN_FILT, VIN_BUCK, and the buck switch nodes SW_5V, SW_3V3);
+  Surge 2.0 mm, 0.5 mm clearance (VIN_TERM, VIN_PROT: terminal → PTC → TVS, 250 A
+  surge pulse); RF 0.36 mm, 0.2 mm (GNSS_ANT, GNSS_RF_M, GNSS_RF_IN). Pour the
+  surge path, the TVS/terminal GND and the buck switch nodes as copper areas by
+  hand. The class widths are only the defaults for new tracks; DRC
+  (`picocell-gw.kicad_dru`) enforces Surge ≥ 2.0 mm and Power ≥ 0.25 mm. Power
+  main paths are 0.8–1.5 mm or the 3V3_WM pour (≤ 0.5 A); the 0.25–0.4 mm
+  stretches are branches to dividers, pull-ups, logic and the GNSS LDO, and the
+  necks into the TPS2116's 0.5 mm-pitch pins.
 - Passives are 0603 except the six parts in the GNSS RF line (C32, C33, C34, C35,
   R26, L4 stay 0402 to match the 0.36 mm track).
 - Enclosure: apra-norm apraRail DB6-MO6 (449-460-50, 107 × 90 × 48 mm, closed). Chosen over

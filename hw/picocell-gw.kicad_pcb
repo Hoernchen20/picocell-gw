@@ -338,7 +338,7 @@
 				)
 			)
 		)
-		(property "Value" "WM1302_SPI_EU868"
+		(property "Value" "PCIE-52P52H"
 			(at 0 6.35 180)
 			(layer "F.Fab")
 			(uuid "9da27171-6d01-4fce-b883-3ae251f65f75")
@@ -362,7 +362,7 @@
 				)
 			)
 		)
-		(property "Description" "Seeed WM1302 LoRaWAN concentrator, SPI version, in a 52-pin mPCIe socket (pinout per Seeed datasheet 2.5)"
+		(property "Description" "52-pin mPCIe socket for the Seeed WM1302 (pinout per Seeed datasheet 2.5); the module itself is MOD1"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -375,7 +375,7 @@
 				)
 			)
 		)
-		(property "MPN" "socket XUNPU PCIE-52P52H (C266899)"
+		(property "MPN" "XUNPU PCIE-52P52H"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3859,7 +3859,7 @@
 				)
 			)
 		)
-		(property "Value" "68n"
+		(property "Value" "68nH"
 			(at 0 1.17 180)
 			(layer "F.Fab")
 			(uuid "ca3291af-8448-4665-9dfc-4ae7fc54b301")
@@ -4999,7 +4999,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "4.7uH"
 			(at 0 2.95 270)
 			(layer "F.Fab")
 			(uuid "5efe422a-8415-402a-9d97-559c147e5e1d")
@@ -5435,7 +5435,7 @@
 			)
 		)
 	)
-	(footprint "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal"
+	(footprint "picocell:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal_EdgeOverhang"
 		(layer "F.Cu")
 		(uuid "4505f972-f0f3-499c-b97c-7a588c660d7f")
 		(at 183.495 66.53 180)
@@ -6104,7 +6104,7 @@
 				)
 			)
 		)
-		(property "MPN" "2x HCTL PM254-1-20-Z-8.5 (C2897383)"
+		(property "MPN" "WIZnet W5500-EVB-Pico2"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6129,7 +6129,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.22 -0.8)
@@ -7005,7 +7005,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 			(pintype "passive")
 			(uuid "2e8ca1a5-e748-4e61-b656-386a320a1767")
 		)
@@ -7347,7 +7347,7 @@
 			)
 		)
 	)
-	(footprint "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias"
+	(footprint "picocell:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias_Drill0.3"
 		(layer "F.Cu")
 		(uuid "56696f14-7250-44c3-a183-45bcfe6233c8")
 		(at 181.4 89.6 90)
@@ -7751,7 +7751,7 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U1-SW)")
+			(net "/Input protection, 24 V to 5 V/SW_5V")
 			(pinfunction "SW_8")
 			(pintype "power_out")
 			(uuid "129f766d-3830-40e0-9ed9-63d4a60f3828")
@@ -7759,7 +7759,7 @@
 		(pad "9" thru_hole circle
 			(at -0.7 -1.2 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7771,7 +7771,7 @@
 		(pad "9" thru_hole circle
 			(at -0.7 0 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7783,7 +7783,7 @@
 		(pad "9" thru_hole circle
 			(at -0.7 1.2 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7817,7 +7817,7 @@
 		(pad "9" thru_hole circle
 			(at 0.7 -1.2 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7829,7 +7829,7 @@
 		(pad "9" thru_hole circle
 			(at 0.7 0 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -7841,7 +7841,7 @@
 		(pad "9" thru_hole circle
 			(at 0.7 1.2 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -8207,7 +8207,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps563200.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps563201.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -8218,7 +8218,7 @@
 				)
 			)
 		)
-		(property "Description" "3A Synchronous Step-Down Voltage Regulator, Adjustable Output Voltage, 4.5-17V Input Voltage, SOT-23-6"
+		(property "Description" "3A Synchronous Step-Down Voltage Regulator, 4.5-17V Input Voltage, 0.76V to 7V Output Voltage, Eco mode, SOT-23-6"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -8496,7 +8496,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-SW)")
+			(net "/5V_SYS power mux, 3.3 V for the WM1302/SW_3V3")
 			(pinfunction "SW_2")
 			(pintype "output")
 			(uuid "a8901bd4-3c04-4859-8e87-a467c1842d6a")
@@ -9180,7 +9180,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2u"
+		(property "Value" "2.2uH"
 			(at 0 2.95 0)
 			(layer "F.Fab")
 			(uuid "360f0e68-a230-4b4c-a9b9-1c7af19e3f51")
@@ -9417,7 +9417,7 @@
 			(size 1.1 3.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.227273)
-			(net "Net-(U3-SW)")
+			(net "/5V_SYS power mux, 3.3 V for the WM1302/SW_3V3")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "4ab813d8-f8c9-4d1a-bd34-d5f43c36fff2")
@@ -10109,7 +10109,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 			(pinfunction "OUT_5")
 			(pintype "power_out")
 			(uuid "9dc7ee4c-964d-4627-b6b4-0c81aeaefe4f")
@@ -10417,7 +10417,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 			(pintype "passive")
 			(uuid "eb7f9803-edfd-4c45-96bd-fb3b2b96f09e")
 		)
@@ -11816,7 +11816,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.nexperia.com/product/PESD5V0F1BL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11852,6 +11852,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Nexperia PESD5V0F1BL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae753007-b748-4672-9993-05981df850f7")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -14467,7 +14478,7 @@
 			(size 0.6 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "8ea79c8a-1d51-4227-85a7-467b81a83d22")
@@ -14852,7 +14863,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 			(pintype "passive")
 			(uuid "48f6bcde-43ed-4d5a-914a-f7e2be4c8cee")
 		)
@@ -14906,7 +14917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5199164.html"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14919,7 +14930,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" "Unidirectional TVS/ESD diode, V_RWM 3.3 V, SOD-323"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15156,7 +15167,7 @@
 			(size 0.6 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "25b85ede-9065-4b1b-a418-d2a00a256b23")
@@ -15325,7 +15336,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U1-SW)")
+			(net "/Input protection, 24 V to 5 V/SW_5V")
 			(pintype "passive")
 			(uuid "c5c4859e-ca87-495d-8f96-cd87cd29cb11")
 		)
@@ -16160,7 +16171,7 @@
 			(size 1.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 			(pinfunction "VCC_8")
 			(pintype "power_in")
 			(uuid "d30a5a39-f97c-4494-9477-27d7173bf583")
@@ -16495,6 +16506,28 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7836"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "710f7c75-d9ad-483d-87b9-91a9a2f1a223")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TI SN74LVC1G17DBVR"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e930e1c5-c73a-4798-b789-10b115a38667")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -16968,7 +17001,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 			(pintype "passive")
 			(uuid "ddc9e6d3-e541-4399-be83-6bdbdd24ca83")
 		)
@@ -17600,7 +17633,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-SW)")
+			(net "/5V_SYS power mux, 3.3 V for the WM1302/SW_3V3")
 			(pintype "passive")
 			(uuid "e50c592a-7f9e-4219-89d3-429e09ccb6e6")
 		)
@@ -17801,7 +17834,7 @@
 				)
 			)
 		)
-		(property "Value" "15u"
+		(property "Value" "15uH"
 			(at 0 4.6 180)
 			(layer "F.Fab")
 			(uuid "f73a1e3a-e129-440f-a28b-8515ad34fa25")
@@ -17931,7 +17964,7 @@
 			(at -3.25 0 180)
 			(size 2 3.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U1-SW)")
+			(net "/Input protection, 24 V to 5 V/SW_5V")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "97d69204-4cb0-4aed-ac67-c4b2d07dd099")
@@ -19112,7 +19145,7 @@
 				)
 			)
 		)
-		(property "Value" "ATECC608B-SSHDA"
+		(property "Value" "ATECC608B-SSHDA-T"
 			(at 0 3.4 0)
 			(layer "F.Fab")
 			(uuid "d8b8580b-5930-43d0-be94-d320cd1dbb80")
@@ -19167,6 +19200,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Microchip ATECC608B-SSHDA-T"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af850bee-a6b9-42c5-b856-fb0bef67ff92")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -20766,7 +20810,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 			(pintype "passive")
 			(uuid "e455a663-7360-4d39-829d-5a6e6f038cc2")
 		)
@@ -22155,7 +22199,7 @@
 	(segment
 		(start 147.475 81.9)
 		(end 147.475 83.4)
-		(width 0.4)
+		(width 1)
 		(layer "F.Cu")
 		(net "3V3_WM")
 		(uuid "458e3a90-eb18-4089-b1dd-9d47a36a5a1b")
@@ -22183,14 +22227,6 @@
 		(layer "F.Cu")
 		(net "3V3_WM")
 		(uuid "4fb1718a-26fd-4cc8-b2a2-0e3e7b3f2097")
-	)
-	(segment
-		(start 147.475 81.9)
-		(end 147.475 83.4)
-		(width 1)
-		(layer "F.Cu")
-		(net "3V3_WM")
-		(uuid "52ed2379-f552-45a2-839d-d6549fd26699")
 	)
 	(segment
 		(start 101 75.825)
@@ -24781,7 +24817,7 @@
 		(end 183.2 105.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "07a95f52-189d-46fe-8367-cfded7fbfe38")
 	)
 	(segment
@@ -24789,7 +24825,7 @@
 		(end 179 122.055)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "1067827e-e22b-4dd1-b887-f0faae89998c")
 	)
 	(segment
@@ -24797,7 +24833,7 @@
 		(end 174.2 103.3)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "1ebd5089-9381-4577-92eb-05e515aba691")
 	)
 	(segment
@@ -24805,7 +24841,7 @@
 		(end 179.45 104)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "1f477931-9e1c-4cac-88e9-d7b8f5efbaa6")
 	)
 	(segment
@@ -24813,7 +24849,7 @@
 		(end 178.6 103.6)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "302fc28c-24ea-40c1-aad4-db88178cdb2e")
 	)
 	(segment
@@ -24821,7 +24857,7 @@
 		(end 179 104)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "3d734717-e074-4c64-95e6-41b12ae289c6")
 	)
 	(segment
@@ -24829,7 +24865,7 @@
 		(end 182.375 106.325)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "497c3ca1-9a1e-4496-8824-d34e4641881e")
 	)
 	(segment
@@ -24837,7 +24873,7 @@
 		(end 186.05 104)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "530356eb-8249-4aaf-af0e-451caf7554cc")
 	)
 	(segment
@@ -24845,7 +24881,7 @@
 		(end 182.025 122.055)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "8cccf27e-2636-464b-a498-fe3c21a5a86a")
 	)
 	(segment
@@ -24853,7 +24889,7 @@
 		(end 184.6 100.775)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "900c3d66-6612-4162-a4d9-0a079711baa0")
 	)
 	(segment
@@ -24861,7 +24897,7 @@
 		(end 186.05 105.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "940bb36b-0912-48eb-97d2-ea3e140098e3")
 	)
 	(segment
@@ -24869,7 +24905,7 @@
 		(end 186.4 100.775)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "95bfe8cc-f22c-4ab9-9375-a21d37f2b250")
 	)
 	(segment
@@ -24877,7 +24913,7 @@
 		(end 177 123.175)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "98126ce7-066c-4685-bb43-274d505862ea")
 	)
 	(segment
@@ -24885,7 +24921,7 @@
 		(end 174.2 123.175)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "ade90784-e248-4769-b362-395a9e90ef94")
 	)
 	(segment
@@ -24893,7 +24929,7 @@
 		(end 183.3 99.05)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "c034a6d0-cf5e-40e3-9e56-a4dee4de38d6")
 	)
 	(segment
@@ -24901,7 +24937,7 @@
 		(end 182.375 107)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "ca61fdd8-d542-472d-af21-d5d4386a7893")
 	)
 	(segment
@@ -24909,7 +24945,7 @@
 		(end 177.9 123.175)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "cdf4f03b-0eab-448f-a13e-f72c57a3b7ed")
 	)
 	(segment
@@ -24917,7 +24953,7 @@
 		(end 183.3 100.775)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "e4dc2575-7aa9-4e3c-bac8-a0d2f7963248")
 	)
 	(segment
@@ -24925,7 +24961,7 @@
 		(end 186.05 103.85)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "e71b87e5-8ee1-4fba-85fe-af6745114844")
 	)
 	(segment
@@ -24933,7 +24969,7 @@
 		(end 183.3 102.3)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "ec843426-80a0-4ef6-a742-5712be0d0119")
 	)
 	(segment
@@ -24941,7 +24977,7 @@
 		(end 175.2 102.3)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "fbe45f4a-a0cf-42d3-81c5-069dba921383")
 	)
 	(segment
@@ -24949,7 +24985,7 @@
 		(end 186.4 103.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "/Quectel L76K GNSS (DNP)/3V3_GNSS")
 		(uuid "fc45e67b-8629-4cde-b1ec-54d96c96d0ec")
 	)
 	(segment
@@ -25005,7 +25041,7 @@
 		(end 176.25 87.4)
 		(width 1)
 		(layer "F.Cu")
-		(net "Net-(U1-SW)")
+		(net "/Input protection, 24 V to 5 V/SW_5V")
 		(uuid "1f17fb80-ad0e-40c6-b254-1e265511e0eb")
 	)
 	(segment
@@ -25013,7 +25049,7 @@
 		(end 179.495 87.125)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(U1-SW)")
+		(net "/Input protection, 24 V to 5 V/SW_5V")
 		(uuid "74ef2808-2f58-487f-8a29-cf39dee41a13")
 	)
 	(segment
@@ -25021,7 +25057,7 @@
 		(end 143.4 75)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-SW)")
+		(net "/5V_SYS power mux, 3.3 V for the WM1302/SW_3V3")
 		(uuid "2714f35e-9734-4dc0-9830-00592dab704f")
 	)
 	(segment
@@ -25029,7 +25065,7 @@
 		(end 143.4 78)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(U3-SW)")
+		(net "/5V_SYS power mux, 3.3 V for the WM1302/SW_3V3")
 		(uuid "5d1c029c-64ae-4be1-b4cc-42717f41a30e")
 	)
 	(segment
@@ -25037,7 +25073,7 @@
 		(end 141.775 78)
 		(width 0.4)
 		(layer "F.Cu")
-		(net "Net-(U3-SW)")
+		(net "/5V_SYS power mux, 3.3 V for the WM1302/SW_3V3")
 		(uuid "95cfb85f-86e7-47c9-9acb-f5d5d0b289d9")
 	)
 	(segment
@@ -25045,7 +25081,7 @@
 		(end 144.5 75)
 		(width 1)
 		(layer "F.Cu")
-		(net "Net-(U3-SW)")
+		(net "/5V_SYS power mux, 3.3 V for the WM1302/SW_3V3")
 		(uuid "9f32c0ce-d2b3-4295-bb2b-21d5cab35067")
 	)
 	(segment

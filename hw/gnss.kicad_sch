@@ -2549,7 +2549,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5199164.html"
 			(at 88.9 67.31 0)
 			(effects
 				(font
@@ -2558,7 +2558,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" "Unidirectional TVS/ESD diode, V_RWM 3.3 V, SOD-323"
 			(at 88.9 67.31 0)
 			(effects
 				(font
@@ -3625,7 +3625,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.nexperia.com/product/PESD5V0F1BL"
 			(at 226.06 107.95 0)
 			(effects
 				(font
@@ -3644,6 +3644,15 @@
 			)
 		)
 		(property "LCSC" "C45961"
+			(at 226.06 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "Nexperia PESD5V0F1BL"
 			(at 226.06 107.95 0)
 			(effects
 				(font
@@ -3837,7 +3846,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "68n"
+		(property "Value" "68nH"
 			(at 236.22 88.9 0)
 			(effects
 				(font
@@ -3920,7 +3929,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 129.54 0)
+		(at 162.56 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3928,7 +3937,7 @@
 		(dnp no)
 		(uuid "5e875cc1-49a2-5543-ac94-ab2b419a0933")
 		(property "Reference" "#PWR06001"
-			(at 160.02 129.54 0)
+			(at 162.56 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3937,7 +3946,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 133.35 0)
+			(at 162.56 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3945,7 +3954,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 129.54 0)
+			(at 162.56 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3954,7 +3963,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 129.54 0)
+			(at 162.56 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3963,7 +3972,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 129.54 0)
+			(at 162.56 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5731,6 +5740,12 @@
 		(uuid "f2dd995e-4df6-5d4c-8d5e-b5b1821c4131")
 	)
 	(junction
+		(at 162.56 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93eba41d-bfe7-46da-9d14-92e318aeb898")
+	)
+	(junction
 		(at 160.02 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6049,6 +6064,17 @@
 				)
 			)
 		)
+	)
+	(label "3V3_GNSS"
+		(at 71.12 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e2a4f94-17c1-4781-8800-87679520183b")
 	)
 	(label "GNSS_RF_IN"
 		(at 175.26 104.14 0)

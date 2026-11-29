@@ -500,7 +500,7 @@
 				)
 			)
 		)
-		(symbol "Regulator_Switching:TPS563200"
+		(symbol "Regulator_Switching:TPS563201"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -513,7 +513,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TPS563200"
+			(property "Value" "TPS563201"
 				(at -2.54 6.35 0)
 				(effects
 					(font
@@ -532,7 +532,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps563200.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps563201.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -541,7 +541,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "3A Synchronous Step-Down Voltage Regulator, Adjustable Output Voltage, 4.5-17V Input Voltage, SOT-23-6"
+			(property "Description" "3A Synchronous Step-Down Voltage Regulator, 4.5-17V Input Voltage, 0.76V to 7V Output Voltage, Eco mode, SOT-23-6"
 				(at 0 0 0)
 				(effects
 					(font
@@ -568,7 +568,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "TPS563200_0_1"
+			(symbol "TPS563201_0_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -581,7 +581,7 @@
 					)
 				)
 			)
-			(symbol "TPS563200_1_1"
+			(symbol "TPS563201_1_1"
 				(pin power_in line
 					(at 0 -7.62 90)
 					(length 2.54)
@@ -1440,7 +1440,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS563200")
+		(lib_id "Regulator_Switching:TPS563201")
 		(at 172.72 63.5 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1475,7 +1475,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps563200.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps563201.pdf"
 			(at 172.72 63.5 0)
 			(effects
 				(font
@@ -1484,7 +1484,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "3A Synchronous Step-Down Voltage Regulator, Adjustable Output Voltage, 4.5-17V Input Voltage, SOT-23-6"
+		(property "Description" "3A Synchronous Step-Down Voltage Regulator, 4.5-17V Input Voltage, 0.76V to 7V Output Voltage, Eco mode, SOT-23-6"
 			(at 172.72 63.5 0)
 			(effects
 				(font
@@ -1822,7 +1822,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2u"
+		(property "Value" "2.2uH"
 			(at 203.2 58.42 90)
 			(effects
 				(font
@@ -3611,5 +3611,16 @@
 			(justify left top)
 		)
 		(uuid "e21c8850-598b-5d05-a9a6-bb75879a1a74")
+	)
+	(label "SW_3V3"
+		(at 193.04 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dff3cd53-16f5-4538-b4d7-84a62d55e970")
 	)
 )

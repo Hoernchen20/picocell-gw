@@ -16,3 +16,17 @@
 	(layer "B.Cu")
 	(condition "A.NetClass == 'RF'")
 	(constraint disallow track via))
+
+# Power and Surge class widths (kicad_pro) are only the defaults for new tracks;
+# these rules are what DRC enforces. Surge (24 V input up to the TVS, 250 A
+# surge pulse) stays at its full 2.0 mm. Power main paths are 0.8-1.5 mm or the
+# 3V3_WM pour; branches to dividers, pull-ups and logic, and the necks into the
+# TPS2116's 0.5 mm-pitch pins, go down to 0.25 mm. The floor keeps a Default
+# 0.2 mm track off these nets.
+(rule "Surge track width"
+	(condition "A.NetClass == 'Surge'")
+	(constraint track_width (min 2.0mm)))
+
+(rule "Power track width"
+	(condition "A.NetClass == 'Power'")
+	(constraint track_width (min 0.25mm)))
