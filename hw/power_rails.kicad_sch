@@ -3612,4 +3612,15 @@
 		)
 		(uuid "e21c8850-598b-5d05-a9a6-bb75879a1a74")
 	)
+	(label "SW_3V3"
+		(at 193.04 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dff3cd53-16f5-4538-b4d7-84a62d55e970")
+	)
 )

@@ -5456,4 +5456,15 @@
 		)
 		(uuid "6018f44b-7cba-4a9f-b3ec-b9674e6014a8")
 	)
+	(label "SW_5V"
+		(at 213.36 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "508d228a-415f-4895-b8b3-eaff84b28d94")
+	)
 )

@@ -1586,7 +1586,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board no)
-		(dnp no)
+		(dnp yes)
 		(uuid "74ad40e5-d637-4e36-8a9a-def88858f08d")
 		(property "Reference" "J4"
 			(at 203.2 153.67 0)
@@ -1667,7 +1667,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board no)
-		(dnp no)
+		(dnp yes)
 		(uuid "7e56b395-8ade-425d-8fb5-eeba0c948c7e")
 		(property "Reference" "J5"
 			(at 203.2 173.99 0)
@@ -1748,7 +1748,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5b8f3365-2628-5f1b-ae68-98abe33bf875")
 		(property "Reference" "A1"
 			(at 137.16 70.485 0)
